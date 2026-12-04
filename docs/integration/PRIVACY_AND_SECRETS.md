@@ -41,6 +41,13 @@ Vì vậy: không DB, không snapshot, không user_backup, không session, khôn
 Các file bao gồm catalog kỹ thuật và ghi chú pentest có token/từ khóa hardcode. Giá trị gốc không được in ra.
 Nguồn gốc (private) vẫn giữ; nếu cần, xem trong repo nguồn bằng quyền của bạn.
 
+## Bị loại sau khi review (commit follow-up)
+
+- `source-archive/lacia-core-backup/config.yaml` — **runtime config gốc**, không đưa vào theo §6.
+  Đã phát hiện khi rà cây sau lần push đầu và được loại ở commit follow-up (không force-push).
+  File này không chứa secret theo scan strict, nhưng vẫn bị loại vì là cấu hình runtime chưa kiểm tra.
+  Vì vậy tổng số loại trừ là **89**, và số file duy nhất trong cây là **1.235**.
+
 ## Kiểm tra lại
 
 - Không còn `*.db`/`*.sqlite`/`snapshots`/`user_backup` trong cây (xem TEST_REPORT).

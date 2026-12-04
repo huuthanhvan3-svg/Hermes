@@ -35,3 +35,8 @@ Toàn bộ danh sách: `exclusions.json` (để bên cạnh).
 
 Có 297 dòng manifest trùng path (cùng sha256), do một số skill gói sẵn
 bộ kỹ năng con trong nội dung; trên đĩa chỉ có một bản. CSV đã dedupe theo path.
+
+## Bị loại sau khi review
+
+`source-archive/lacia-core-backup/config.yaml` (runtime config gốc) đã bị loại ở commit follow-up
+theo §6. Sau loại trừ này: 1.235 file duy nhất, 89 lý do loại trừ. Xem `PRIVACY_AND_SECRETS.md`.

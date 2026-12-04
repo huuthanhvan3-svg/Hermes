@@ -63,13 +63,13 @@ Kiểm tra lại trên cây đích: 0 kết quả khớp.
 
 ### 6. Độ phủ
 - Tổng file nguồn: 2.166.
-- Path duy nhất trong cây tích hợp: 1.236.
-- Loại trừ: 88; canonical/pending: 89 (trong đó có phần đã copy).
+- Path duy nhất trong cây tích hợp: 1.235 (sau khi loại config.yaml runtime ở commit follow-up).
+- Loại trừ: 89; canonical/pending: 89 (trong đó có phần đã copy).
 - 232 kỹ năng chuẩn; 232 `SKILL.md`; 43 file references (gồm README).
-- 30 file `source-archive/` (docs/catalogs/scripts còn lại).
+- 29 file `source-archive/` (docs/catalogs/scripts còn lại).
 
-Lưu ý manifest: 1.533 thao tác ghi nhưng 1.236 path duy nhất; 297 trùng là bản lồng trong nội dung
-skill (ví dụ skill gói sẵn một repo skill con) ghi hai lần với cùng sha256.
+Lưu ý manifest: 1.533 thao tác ghi nhưng 1.236 path duy nhất trong manifest (1 file bị loại
+sau review → 1.235 trên cây); 297 trùng là bản lồng trong nội dung skill ghi hai lần với cùng sha256.
 
 ### 7. Config example
 - Đọc schema `config.yaml` nguồn (367 leaf), sinh lại cấu trúc, thay mọi giá trị chuỗi bằng `<value>`,
