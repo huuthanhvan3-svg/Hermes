@@ -1,0 +1,866 @@
+[
+  {
+    "name": "api-and-interface-design",
+    "has_readme": false
+  },
+  {
+    "name": "browser-testing-with-devtools",
+    "has_readme": false
+  },
+  {
+    "name": "ci-cd-and-automation",
+    "has_readme": false
+  },
+  {
+    "name": "code-review-and-quality",
+    "has_readme": false
+  },
+  {
+    "name": "code-simplification",
+    "has_readme": false
+  },
+  {
+    "name": "context-engineering",
+    "has_readme": false
+  },
+  {
+    "name": "debugging-and-error-recovery",
+    "has_readme": false
+  },
+  {
+    "name": "deprecation-and-migration",
+    "has_readme": false
+  },
+  {
+    "name": "documentation-and-adrs",
+    "has_readme": false
+  },
+  {
+    "name": "doubt-driven-development",
+    "has_readme": false
+  },
+  {
+    "name": "frontend-ui-engineering",
+    "has_readme": false
+  },
+  {
+    "name": "git-workflow-and-versioning",
+    "has_readme": false
+  },
+  {
+    "name": "idea-refine",
+    "has_readme": false
+  },
+  {
+    "name": "incremental-implementation",
+    "has_readme": false
+  },
+  {
+    "name": "performance-optimization",
+    "has_readme": false
+  },
+  {
+    "name": "planning-and-task-breakdown",
+    "has_readme": false
+  },
+  {
+    "name": "security-and-hardening",
+    "has_readme": false
+  },
+  {
+    "name": "shipping-and-launch",
+    "has_readme": false
+  },
+  {
+    "name": "source-driven-development",
+    "has_readme": false
+  },
+  {
+    "name": "spec-driven-development",
+    "has_readme": false
+  },
+  {
+    "name": "test-driven-development",
+    "has_readme": false
+  },
+  {
+    "name": "using-agent-skills",
+    "has_readme": false
+  },
+  {
+    "name": "write-a-skill",
+    "has_readme": false
+  },
+  {
+    "name": "obsidian-vault",
+    "has_readme": false
+  },
+  {
+    "name": "scaffold-exercises",
+    "has_readme": false
+  },
+  {
+    "name": "setup-pre-commit",
+    "has_readme": false
+  },
+  {
+    "name": "git-guardrails-claude-code",
+    "has_readme": false
+  },
+  {
+    "name": "zoom-out",
+    "has_readme": false
+  },
+  {
+    "name": "triage",
+    "has_readme": false
+  },
+  {
+    "name": "tdd",
+    "has_readme": false
+  },
+  {
+    "name": "prototype",
+    "has_readme": false
+  },
+  {
+    "name": "improve-codebase-architecture",
+    "has_readme": false
+  },
+  {
+    "name": "defuddle",
+    "has_readme": false
+  },
+  {
+    "name": "json-canvas",
+    "has_readme": false
+  },
+  {
+    "name": "obsidian-bases",
+    "has_readme": false
+  },
+  {
+    "name": "obsidian-cli",
+    "has_readme": false
+  },
+  {
+    "name": "obsidian-markdown",
+    "has_readme": false
+  },
+  {
+    "name": "agent-best-practices",
+    "has_readme": false
+  },
+  {
+    "name": "hub-explorer",
+    "has_readme": false
+  },
+  {
+    "name": "kb-architecture",
+    "has_readme": false
+  },
+  {
+    "name": "kb-review",
+    "has_readme": false
+  },
+  {
+    "name": "skill-authoring-best-practices",
+    "has_readme": false
+  },
+  {
+    "name": "skill-creator-guide",
+    "has_readme": false
+  },
+  {
+    "name": "agentic-self-improvement",
+    "has_readme": true
+  },
+  {
+    "name": "artifact-preview",
+    "has_readme": true
+  },
+  {
+    "name": "deep-research",
+    "has_readme": true
+  },
+  {
+    "name": "gh-copilot",
+    "has_readme": true
+  },
+  {
+    "name": "api-and-interface-design",
+    "has_readme": false
+  },
+  {
+    "name": "browser-testing-with-devtools",
+    "has_readme": false
+  },
+  {
+    "name": "ci-cd-and-automation",
+    "has_readme": false
+  },
+  {
+    "name": "code-review-and-quality",
+    "has_readme": false
+  },
+  {
+    "name": "code-simplification",
+    "has_readme": false
+  },
+  {
+    "name": "context-engineering",
+    "has_readme": false
+  },
+  {
+    "name": "debugging-and-error-recovery",
+    "has_readme": false
+  },
+  {
+    "name": "deprecation-and-migration",
+    "has_readme": false
+  },
+  {
+    "name": "documentation-and-adrs",
+    "has_readme": false
+  },
+  {
+    "name": "doubt-driven-development",
+    "has_readme": false
+  },
+  {
+    "name": "frontend-ui-engineering",
+    "has_readme": false
+  },
+  {
+    "name": "git-workflow-and-versioning",
+    "has_readme": false
+  },
+  {
+    "name": "idea-refine",
+    "has_readme": false
+  },
+  {
+    "name": "incremental-implementation",
+    "has_readme": false
+  },
+  {
+    "name": "performance-optimization",
+    "has_readme": false
+  },
+  {
+    "name": "planning-and-task-breakdown",
+    "has_readme": false
+  },
+  {
+    "name": "security-and-hardening",
+    "has_readme": false
+  },
+  {
+    "name": "shipping-and-launch",
+    "has_readme": false
+  },
+  {
+    "name": "source-driven-development",
+    "has_readme": false
+  },
+  {
+    "name": "spec-driven-development",
+    "has_readme": false
+  },
+  {
+    "name": "test-driven-development",
+    "has_readme": false
+  },
+  {
+    "name": "using-agent-skills",
+    "has_readme": false
+  },
+  {
+    "name": "design-an-interface",
+    "has_readme": false
+  },
+  {
+    "name": "qa",
+    "has_readme": false
+  },
+  {
+    "name": "request-refactor-plan",
+    "has_readme": false
+  },
+  {
+    "name": "ubiquitous-language",
+    "has_readme": false
+  },
+  {
+    "name": "diagnose",
+    "has_readme": false
+  },
+  {
+    "name": "grill-with-docs",
+    "has_readme": false
+  },
+  {
+    "name": "improve-codebase-architecture",
+    "has_readme": false
+  },
+  {
+    "name": "prototype",
+    "has_readme": false
+  },
+  {
+    "name": "setup-matt-pocock-skills",
+    "has_readme": false
+  },
+  {
+    "name": "tdd",
+    "has_readme": false
+  },
+  {
+    "name": "to-issues",
+    "has_readme": false
+  },
+  {
+    "name": "to-prd",
+    "has_readme": false
+  },
+  {
+    "name": "triage",
+    "has_readme": false
+  },
+  {
+    "name": "zoom-out",
+    "has_readme": false
+  },
+  {
+    "name": "review",
+    "has_readme": false
+  },
+  {
+    "name": "writing-beats",
+    "has_readme": false
+  },
+  {
+    "name": "writing-fragments",
+    "has_readme": false
+  },
+  {
+    "name": "writing-shape",
+    "has_readme": false
+  },
+  {
+    "name": "git-guardrails-claude-code",
+    "has_readme": false
+  },
+  {
+    "name": "migrate-to-shoehorn",
+    "has_readme": false
+  },
+  {
+    "name": "scaffold-exercises",
+    "has_readme": false
+  },
+  {
+    "name": "setup-pre-commit",
+    "has_readme": false
+  },
+  {
+    "name": "edit-article",
+    "has_readme": false
+  },
+  {
+    "name": "obsidian-vault",
+    "has_readme": false
+  },
+  {
+    "name": "caveman",
+    "has_readme": false
+  },
+  {
+    "name": "grill-me",
+    "has_readme": false
+  },
+  {
+    "name": "handoff",
+    "has_readme": false
+  },
+  {
+    "name": "write-a-skill",
+    "has_readme": false
+  },
+  {
+    "name": "defuddle",
+    "has_readme": false
+  },
+  {
+    "name": "json-canvas",
+    "has_readme": false
+  },
+  {
+    "name": "obsidian-bases",
+    "has_readme": false
+  },
+  {
+    "name": "obsidian-cli",
+    "has_readme": false
+  },
+  {
+    "name": "obsidian-markdown",
+    "has_readme": false
+  },
+  {
+    "name": "patent-disclosure-skill",
+    "has_readme": true
+  },
+  {
+    "name": "software-copyright",
+    "has_readme": false
+  },
+  {
+    "name": "docx-toolkit",
+    "has_readme": false
+  },
+  {
+    "name": "brainstorming",
+    "has_readme": false
+  },
+  {
+    "name": "dispatching-parallel-agents",
+    "has_readme": false
+  },
+  {
+    "name": "executing-plans",
+    "has_readme": false
+  },
+  {
+    "name": "finishing-a-development-branch",
+    "has_readme": false
+  },
+  {
+    "name": "receiving-code-review",
+    "has_readme": false
+  },
+  {
+    "name": "requesting-code-review",
+    "has_readme": false
+  },
+  {
+    "name": "subagent-driven-development",
+    "has_readme": false
+  },
+  {
+    "name": "systematic-debugging",
+    "has_readme": false
+  },
+  {
+    "name": "test-driven-development",
+    "has_readme": false
+  },
+  {
+    "name": "using-git-worktrees",
+    "has_readme": false
+  },
+  {
+    "name": "using-superpowers",
+    "has_readme": false
+  },
+  {
+    "name": "verification-before-completion",
+    "has_readme": false
+  },
+  {
+    "name": "writing-plans",
+    "has_readme": false
+  },
+  {
+    "name": "writing-skills",
+    "has_readme": false
+  },
+  {
+    "name": "all-tools-master",
+    "has_readme": true
+  },
+  {
+    "name": "pentest-methodology",
+    "has_readme": false
+  },
+  {
+    "name": "yuanbao",
+    "has_readme": false
+  },
+  {
+    "name": "browser-automation-scraping",
+    "has_readme": false
+  },
+  {
+    "name": "casino-app-analysis",
+    "has_readme": false
+  },
+  {
+    "name": "github-research",
+    "has_readme": false
+  },
+  {
+    "name": "data-to-mobile-app",
+    "has_readme": false
+  },
+  {
+    "name": "writing-plans",
+    "has_readme": false
+  },
+  {
+    "name": "test-driven-development",
+    "has_readme": false
+  },
+  {
+    "name": "systematic-debugging",
+    "has_readme": false
+  },
+  {
+    "name": "subagent-driven-development",
+    "has_readme": false
+  },
+  {
+    "name": "spike",
+    "has_readme": false
+  },
+  {
+    "name": "requesting-code-review",
+    "has_readme": false
+  },
+  {
+    "name": "python-debugpy",
+    "has_readme": false
+  },
+  {
+    "name": "plan",
+    "has_readme": false
+  },
+  {
+    "name": "node-inspect-debugger",
+    "has_readme": false
+  },
+  {
+    "name": "hermes-agent-skill-authoring",
+    "has_readme": false
+  },
+  {
+    "name": "debugging-hermes-tui-commands",
+    "has_readme": false
+  },
+  {
+    "name": "xurl",
+    "has_readme": false
+  },
+  {
+    "name": "openhue",
+    "has_readme": false
+  },
+  {
+    "name": "research-paper-writing",
+    "has_readme": false
+  },
+  {
+    "name": "polymarket",
+    "has_readme": false
+  },
+  {
+    "name": "llm-wiki",
+    "has_readme": false
+  },
+  {
+    "name": "blogwatcher",
+    "has_readme": false
+  },
+  {
+    "name": "arxiv",
+    "has_readme": false
+  },
+  {
+    "name": "godmode",
+    "has_readme": false
+  },
+  {
+    "name": "notion",
+    "has_readme": false
+  },
+  {
+    "name": "lacia-persona",
+    "has_readme": false
+  },
+  {
+    "name": "teams-meeting-pipeline",
+    "has_readme": false
+  },
+  {
+    "name": "powerpoint",
+    "has_readme": false
+  },
+  {
+    "name": "ocr-and-documents",
+    "has_readme": false
+  },
+  {
+    "name": "nano-pdf",
+    "has_readme": false
+  },
+  {
+    "name": "maps",
+    "has_readme": false
+  },
+  {
+    "name": "linear",
+    "has_readme": false
+  },
+  {
+    "name": "google-workspace",
+    "has_readme": false
+  },
+  {
+    "name": "airtable",
+    "has_readme": false
+  },
+  {
+    "name": "obsidian",
+    "has_readme": false
+  },
+  {
+    "name": "ml-pipeline-backtest",
+    "has_readme": false
+  },
+  {
+    "name": "ml-optimization-pipeline",
+    "has_readme": false
+  },
+  {
+    "name": "crypto-trading-strategy",
+    "has_readme": false
+  },
+  {
+    "name": "dspy",
+    "has_readme": false
+  },
+  {
+    "name": "segment-anything",
+    "has_readme": false
+  },
+  {
+    "name": "audiocraft",
+    "has_readme": false
+  },
+  {
+    "name": "vllm",
+    "has_readme": false
+  },
+  {
+    "name": "obliteratus",
+    "has_readme": false
+  },
+  {
+    "name": "llama-cpp",
+    "has_readme": false
+  },
+  {
+    "name": "huggingface-hub",
+    "has_readme": false
+  },
+  {
+    "name": "weights-and-biases",
+    "has_readme": false
+  },
+  {
+    "name": "lm-evaluation-harness",
+    "has_readme": false
+  },
+  {
+    "name": "youtube-content",
+    "has_readme": false
+  },
+  {
+    "name": "spotify",
+    "has_readme": false
+  },
+  {
+    "name": "songsee",
+    "has_readme": false
+  },
+  {
+    "name": "heartmula",
+    "has_readme": false
+  },
+  {
+    "name": "gif-search",
+    "has_readme": false
+  },
+  {
+    "name": "native-mcp",
+    "has_readme": false
+  },
+  {
+    "name": "github-repo-management",
+    "has_readme": false
+  },
+  {
+    "name": "github-pr-workflow",
+    "has_readme": false
+  },
+  {
+    "name": "github-issues",
+    "has_readme": false
+  },
+  {
+    "name": "github-code-review",
+    "has_readme": false
+  },
+  {
+    "name": "github-auth",
+    "has_readme": false
+  },
+  {
+    "name": "codebase-inspection",
+    "has_readme": false
+  },
+  {
+    "name": "pokemon-player",
+    "has_readme": false
+  },
+  {
+    "name": "minecraft-modpack-server",
+    "has_readme": false
+  },
+  {
+    "name": "himalaya",
+    "has_readme": false
+  },
+  {
+    "name": "dogfood",
+    "has_readme": false
+  },
+  {
+    "name": "webhook-subscriptions",
+    "has_readme": false
+  },
+  {
+    "name": "kanban-worker",
+    "has_readme": false
+  },
+  {
+    "name": "kanban-orchestrator",
+    "has_readme": false
+  },
+  {
+    "name": "jupyter-live-kernel",
+    "has_readme": false
+  },
+  {
+    "name": "touchdesigner-mcp",
+    "has_readme": false
+  },
+  {
+    "name": "songwriting-and-ai-music",
+    "has_readme": false
+  },
+  {
+    "name": "sketch",
+    "has_readme": false
+  },
+  {
+    "name": "pretext",
+    "has_readme": false
+  },
+  {
+    "name": "popular-web-designs",
+    "has_readme": false
+  },
+  {
+    "name": "pixel-art",
+    "has_readme": false
+  },
+  {
+    "name": "p5js",
+    "has_readme": true
+  },
+  {
+    "name": "manim-video",
+    "has_readme": true
+  },
+  {
+    "name": "humanizer",
+    "has_readme": false
+  },
+  {
+    "name": "excalidraw",
+    "has_readme": false
+  },
+  {
+    "name": "design-md",
+    "has_readme": false
+  },
+  {
+    "name": "creative-ideation",
+    "has_readme": false
+  },
+  {
+    "name": "comfyui",
+    "has_readme": false
+  },
+  {
+    "name": "claude-design",
+    "has_readme": false
+  },
+  {
+    "name": "baoyu-infographic",
+    "has_readme": false
+  },
+  {
+    "name": "baoyu-comic",
+    "has_readme": false
+  },
+  {
+    "name": "ascii-video",
+    "has_readme": true
+  },
+  {
+    "name": "ascii-art",
+    "has_readme": false
+  },
+  {
+    "name": "architecture-diagram",
+    "has_readme": false
+  },
+  {
+    "name": "opencode",
+    "has_readme": false
+  },
+  {
+    "name": "hermes-agent",
+    "has_readme": false
+  },
+  {
+    "name": "codex",
+    "has_readme": false
+  },
+  {
+    "name": "claude-code",
+    "has_readme": false
+  },
+  {
+    "name": "macos-computer-use",
+    "has_readme": false
+  },
+  {
+    "name": "imessage",
+    "has_readme": false
+  },
+  {
+    "name": "findmy",
+    "has_readme": false
+  },
+  {
+    "name": "apple-reminders",
+    "has_readme": false
+  },
+  {
+    "name": "apple-notes",
+    "has_readme": false
+  }
+]

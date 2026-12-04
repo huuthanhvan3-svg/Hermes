@@ -1,0 +1,21 @@
+# Large / auto-generated files
+*.log
+*.db-journal
+__pycache__/
+*.pyc
+*.pytestcache/
+
+# Cache
+.cache/
+image_cache/
+cache/
+
+# Temp
+tmp/
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+
+

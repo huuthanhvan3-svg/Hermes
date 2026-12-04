@@ -1,0 +1,25 @@
+# dữ liệu trạng thái / cá nhân
+*.db
+*.sqlite
+*.sqlite3
+snapshots/
+user_backup/
+sessions/
+logs/
+*.log
+
+# secret / credential
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*
+secrets*
+
+# runtime / cache
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/

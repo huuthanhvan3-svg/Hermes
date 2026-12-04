@@ -1,0 +1,530 @@
+[
+ {
+  "source": "lacia-core-backup",
+  "path": "all-tools-master/restore.sh",
+  "reason": "auto_push_or_restore_script",
+  "bytes": 775
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "lacia_memory.db",
+  "reason": "extension_.db",
+  "bytes": 73728
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "restore.sh",
+  "reason": "auto_push_or_restore_script",
+  "bytes": 1006
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "restore_all.sh",
+  "reason": "auto_push_or_restore_script",
+  "bytes": 2702
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "state.db",
+  "reason": "extension_.db",
+  "bytes": 43274240
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "cron/crontab_backup.txt",
+  "reason": "cron_dir",
+  "bytes": 441
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "scripts/hermes_backup.sh",
+  "reason": "auto_push_or_restore_script",
+  "bytes": 183
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "scripts/hermes_backup_manager.py",
+  "reason": "auto_push_or_restore_script",
+  "bytes": 6513
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "skills/all-tools-master/scripts/restore.sh",
+  "reason": "auto_push_or_restore_script",
+  "bytes": 775
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "snapshots/hermes_backup_20260518_2100_light/state.db",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 63414272
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "snapshots/hermes_backup_20260518_2130_light/state.db",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 63414272
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "snapshots/hermes_backup_20260518_2200_full/config.yaml",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 13325
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "snapshots/hermes_backup_20260518_2200_full/state.db",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 64290816
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "snapshots/hermes_backup_20260518_2200_light/state.db",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 64290816
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "snapshots/hermes_backup_20260518_2230_light/state.db",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 64290816
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "snapshots/hermes_backup_20260518_2300_light/state.db",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 64835584
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "snapshots/hermes_backup_20260518_2330_light/state.db",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 64835584
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "snapshots/hermes_backup_20260519_0000_full/config.yaml",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 14481
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "snapshots/hermes_backup_20260519_0000_full/state.db",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 66183168
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "snapshots/hermes_backup_20260519_0000_light/state.db",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 66183168
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "snapshots/hermes_backup_20260519_0030_light/state.db",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 66547712
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "snapshots/hermes_backup_20260519_0100_light/state.db",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 69111808
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/DANH_SÁCH_TEMPLATE.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 2741
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/FINAL_REPORT_READY.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 3249
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/KY_UC_23052026.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 9069
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/LACIA_ULTIMATE_CORE.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 20597
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/SUBMIT_PLAN.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 3404
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/SUBMIT_SUMMARY.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 1886
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_batch_summary.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 2911
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug12_final.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 1986
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug12_takeaway_sendgrid.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 1872
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug13_final.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 2025
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug13_moovit_cloudfront1.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 1759
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug14_final.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 1961
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug14_moovit_cloudfront2.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 1719
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug15_final.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 2078
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug15_magiclabs_elb1.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 1193
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug16_final.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 1859
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug16_luno_invest.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 1045
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug17_final.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 2135
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug17_ua_sfmc.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 1242
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug18_final.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 2025
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug18_ua_fastly.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 1012
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug19_final.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 1970
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug19_snapnames_cloudfront.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 990
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug20_final.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 1874
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug20_webcom_siteforce.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 945
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug21_pubplus_moovit.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 2532
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug22_exacttarget_click_justeat.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 2625
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug23_exacttarget_pages_justeat.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 2304
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug23a_chime_mailgun.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 1758
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug23b_chime_mailgun.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 1764
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug23c_chime_mailgun.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 1770
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug24_sendgrid_emails_restaurants_takeaway.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 2950
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug25_final.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 2051
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug25_ghost_rapyd_cloudfront.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 2121
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug25_image_sfmc_etoro.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 2340
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug26_fireblocks_emails_hubspot.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 1882
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug26_p4c_rapyd_cloudfront.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 1800
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug27_fireblocks_info_hubspot.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 1074
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug27_image_sfmc_takeaway.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 1827
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug28_devhosted_files_rapyd.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 1956
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug28_fireblocks_docs_gitlab.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 954
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug29_fireblocks_events_goldcast.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 943
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug29_image_sfmc_dev_etoro.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 2276
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug30_fireblocks_fleetdm_elb.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 1016
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug30_pages_email_justeat_sfmc.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 1971
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug31_bitso_business_hubspot.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 1059
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug31_sboxghost_rapyd.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 1668
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug32_bitso_devmalta_cloudfront.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 933
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug32_sboxiconslib_rapyd.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 1686
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug33_sboxredirect_rapyd.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 1683
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug33_webcom_campaign_pageserve.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 838
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug34_image_email_justeat_sfmc.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 2329
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug34_webcom_emleads_sendgrid.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 811
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug35_bitso_hlgblog_hubspot.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 856
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug36_bitso_lp_hubspot.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 834
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug37_etoro_sfmc_dev.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 1367
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug4_sendgrid.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 1687
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug5_hexagon.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 1676
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug5_hexagon_SUBMIT.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 1675
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/bug_templates/bug_batch_summary.md",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 2911
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/hermes_data/config-snapshot-20260520_2103.yaml",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 14127
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/hermes_data/config.yaml",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 15635
+ },
+ {
+  "source": "lacia-core-backup",
+  "path": "user_backup/hermes_data/context_length_cache.yaml",
+  "reason": "snapshot_or_user_backup",
+  "bytes": 320
+ },
+ {
+  "source": "hermes-backup",
+  "path": "restore.sh",
+  "reason": "auto_push_or_restore_script",
+  "bytes": 1006
+ },
+ {
+  "source": "hermes-backup",
+  "path": "skills/all-tools-master/scripts/restore.sh",
+  "reason": "auto_push_or_restore_script",
+  "bytes": 775
+ },
+ {
+  "source": "hermes-backup",
+  "path": "skills/productivity/lacia-persona/scripts/hermes_backup.sh",
+  "reason": "auto_push_or_restore_script",
+  "bytes": 2066
+ }
+]

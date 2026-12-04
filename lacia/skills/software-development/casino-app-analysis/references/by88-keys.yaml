@@ -1,0 +1,57 @@
+# BY88 APK — Found Keys & Secrets
+# From analysis on 2026-05-16
+
+## APK
+- Path: /home/laciasupperai/Downloads/BY88_ss.apk (35MB)
+- Package: com.by888.newgame
+- Main Activity: org.cocos2dx.lua.AppActivity
+- Engine: Cocos2D-x Lua + libclinkapi TCP
+
+## Config Server
+- URL: http://res.by88.life/yuenan/config_online.json (HTTP, no auth)
+- GameKey: base64 ~4KB (in config_online.json)
+- Server IPs: 27.124.19.38, 171.244.57.160, 171.244.142.79, 103.97.125.243, 18.162.43.233, 13.229.183.103
+- Port: 8001 (TCP), 80 (HTTP)
+
+## AES Keys (from libclinkapi-lib.so)
+- Cic8Eie8Gig8Tit8 (16 bytes)
+- HIhxLilxIIixJikx (16 bytes)
+- Oio8Pip8Qiq8Rir8 (16 bytes)
+- Bib8Did8Fif8Gig8 (16 bytes)
+- kjj8lji8kj)8lj*8 (16 bytes)
+
+## UUIDs (potential secrets from libclinkapi-lib.so)
+- b75e64dd91884dcb
+- dbcf3a5d23e54722
+- 2a8b19bd142b4e45
+- 1b109d3286c14687
+
+## Crypto Functions (libclinkapi-lib.so)
+- clink_AES_set_encrypt_key
+- clink_AES_set_decrypt_key
+- clink_AES_cbc_encrypt / decrypt
+- PacketCryptoInit, PacketCryptoEncode, PacketCryptoDecode
+- ipconfigSecretKey, ipconfigSecretVIE (C++ statics)
+
+## Lua Encryption (libcocos2dlua.so)
+- Header magic: plc284nnwoyslt48dfolk (26 bytes)
+- Algorithm: XXTEA (DELTA = 0x9E3779B9)
+- Runtime key gen: Lua calls SystemPlatform.makeCode("input")
+- XOR table: [1, 2, 3, 4, 5, 6, 7, 8] (repeating per index)
+- Need Frida hook on real device to capture runtime key
+
+## Web Version
+- URL: https://by88.house
+- Type: Landing page only (download buttons)
+- Cocos Creator bundles at /assets/ (load OK but game is landing page)
+- No login form — only app download
+
+## Login Credentials
+- Phone: 03478984220
+- Password: Kniht98
+
+## Social / Support
+- Telegram: @by88CLUB88888
+- Facebook: /by88by888
+- LiveChat: https://direct.lc.chat/18944453/1
+- SuperInstall: sdk h7jwzdjc49, campaign 1000

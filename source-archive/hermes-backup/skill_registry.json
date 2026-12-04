@@ -1,0 +1,205 @@
+{
+  "skills": {
+    "agentic-self-improvement": {
+      "path": "skills/agentic-self-improvement",
+      "active": true
+    },
+    "all-tools-master": {
+      "path": "skills/all-tools-master",
+      "active": true
+    },
+    "api-and-interface-design": {
+      "path": "skills/api-and-interface-design",
+      "active": true
+    },
+    "artifact-preview": {
+      "path": "skills/artifact-preview",
+      "active": true
+    },
+    "browser-testing-with-devtools": {
+      "path": "skills/browser-testing-with-devtools",
+      "active": true
+    },
+    "ci-cd-and-automation": {
+      "path": "skills/ci-cd-and-automation",
+      "active": true
+    },
+    "code-review-and-quality": {
+      "path": "skills/code-review-and-quality",
+      "active": true
+    },
+    "code-simplification": {
+      "path": "skills/code-simplification",
+      "active": true
+    },
+    "context-engineering": {
+      "path": "skills/context-engineering",
+      "active": true
+    },
+    "debugging-and-error-recovery": {
+      "path": "skills/debugging-and-error-recovery",
+      "active": true
+    },
+    "deep-research": {
+      "path": "skills/deep-research",
+      "active": true
+    },
+    "defuddle": {
+      "path": "skills/defuddle",
+      "active": true
+    },
+    "deprecation-and-migration": {
+      "path": "skills/deprecation-and-migration",
+      "active": true
+    },
+    "documentation-and-adrs": {
+      "path": "skills/documentation-and-adrs",
+      "active": true
+    },
+    "dogfood": {
+      "path": "skills/dogfood",
+      "active": true
+    },
+    "doubt-driven-development": {
+      "path": "skills/doubt-driven-development",
+      "active": true
+    },
+    "frontend-ui-engineering": {
+      "path": "skills/frontend-ui-engineering",
+      "active": true
+    },
+    "gh-copilot": {
+      "path": "skills/gh-copilot",
+      "active": true
+    },
+    "git-guardrails-claude-code": {
+      "path": "skills/git-guardrails-claude-code",
+      "active": true
+    },
+    "git-workflow-and-versioning": {
+      "path": "skills/git-workflow-and-versioning",
+      "active": true
+    },
+    "idea-refine": {
+      "path": "skills/idea-refine",
+      "active": true
+    },
+    "improve-codebase-architecture": {
+      "path": "skills/improve-codebase-architecture",
+      "active": true
+    },
+    "incremental-implementation": {
+      "path": "skills/incremental-implementation",
+      "active": true
+    },
+    "json-canvas": {
+      "path": "skills/json-canvas",
+      "active": true
+    },
+    "obsidian-bases": {
+      "path": "skills/obsidian-bases",
+      "active": true
+    },
+    "obsidian-cli": {
+      "path": "skills/obsidian-cli",
+      "active": true
+    },
+    "obsidian-markdown": {
+      "path": "skills/obsidian-markdown",
+      "active": true
+    },
+    "obsidian-vault": {
+      "path": "skills/obsidian-vault",
+      "active": true
+    },
+    "patent-disclosure-skill": {
+      "path": "skills/patent-disclosure-skill",
+      "active": true
+    },
+    "performance-optimization": {
+      "path": "skills/performance-optimization",
+      "active": true
+    },
+    "planning-and-task-breakdown": {
+      "path": "skills/planning-and-task-breakdown",
+      "active": true
+    },
+    "prototype": {
+      "path": "skills/prototype",
+      "active": true
+    },
+    "scaffold-exercises": {
+      "path": "skills/scaffold-exercises",
+      "active": true
+    },
+    "security-and-hardening": {
+      "path": "skills/security-and-hardening",
+      "active": true
+    },
+    "setup-pre-commit": {
+      "path": "skills/setup-pre-commit",
+      "active": true
+    },
+    "shipping-and-launch": {
+      "path": "skills/shipping-and-launch",
+      "active": true
+    },
+    "software-copyright": {
+      "path": "skills/software-copyright",
+      "active": true
+    },
+    "source-driven-development": {
+      "path": "skills/source-driven-development",
+      "active": true
+    },
+    "spec-driven-development": {
+      "path": "skills/spec-driven-development",
+      "active": true
+    },
+    "tdd": {
+      "path": "skills/tdd",
+      "active": true
+    },
+    "test-driven-development": {
+      "path": "skills/test-driven-development",
+      "active": true
+    },
+    "triage": {
+      "path": "skills/triage",
+      "active": true
+    },
+    "using-agent-skills": {
+      "path": "skills/using-agent-skills",
+      "active": true
+    },
+    "write-a-skill": {
+      "path": "skills/write-a-skill",
+      "active": true
+    },
+    "yuanbao": {
+      "path": "skills/yuanbao",
+      "active": true
+    },
+    "zoom-out": {
+      "path": "skills/zoom-out",
+      "active": true
+    }
+  },
+  "quick_picks": {
+    "bắt API request [PG]": "burp-suite-testing | chrome-devtools",
+    "auto spin / tự động test [PG]": "playwright-mcp-server | playwright-skill",
+    "scrap data không bị chặn [PG]": "brightdata | firecrawl | playwright",
+    "chặn quảng cáo [PG]": "browser-extension-builder",
+    "review security code": "security-review (ECC)",
+    "deploy / CI/CD": "deployment-patterns (ECC)",
+    "nghiên cứu sâu API": "deep-research (ChuckSRQ)",
+    "xem live preview code": "artifact-preview (ChuckSRQ)",
+    "tự cải thiện skill": "agentic-self-improvement (ChuckSRQ)",
+    "quản lý knowledge base": "obsidian-bases | obsidian-markdown",
+    "TDD + architecture": "tdd (mattpocock) | improve-codebase-architecture",
+    "git guardrails": "git-guardrails-claude-code (mattpocock)",
+    "security hardening": "security-and-hardening (addyosmani)",
+    "performance opt": "performance-optimization (addyosmani)",
+    "debug + triage": "debugging-and-error-recovery | triage (mattpocock)"
+  }
+}
