@@ -1,0 +1,525 @@
+model:
+  default: <value>
+  provider: <value>
+  base_url: <value>
+providers: {}
+fallback_providers: []
+credential_pool_strategies:
+  opencode-zen: <value>
+toolsets:
+- <value>
+agent:
+  max_turns: 0
+  gateway_timeout: 0
+  restart_drain_timeout: 0
+  api_max_retries: 0
+  service_tier: <value>
+  tool_use_enforcement: <value>
+  gateway_timeout_warning: 0
+  clarify_timeout: 0
+  gateway_notify_interval: 0
+  gateway_auto_continue_freshness: 0
+  image_input_mode: <value>
+  disabled_toolsets: []
+  verbose: false
+  reasoning_effort: <value>
+  personalities:
+    helpful: <value>
+    concise: <value>
+    technical: <value>
+    creative: <value>
+    teacher: <value>
+    kawaii: <value>
+    catgirl: <value>
+    pirate: <value>
+    shakespeare: <value>
+    surfer: <value>
+    noir: <value>
+    uwu: <value>
+    philosopher: <value>
+    hype: <value>
+terminal:
+  backend: <value>
+  modal_mode: <value>
+  cwd: <value>
+  timeout: 0
+  env_passthrough: []
+  shell_init_files: []
+  auto_source_bashrc: true
+  docker_image: <value>
+  docker_forward_env: []
+  docker_env: {}
+  singularity_image: <value>
+  modal_image: <value>
+  daytona_image: <value>
+  vercel_runtime: <value>
+  container_cpu: 0
+  container_memory: 0
+  container_disk: 0
+  container_persistent: true
+  docker_volumes: []
+  docker_mount_cwd_to_workspace: false
+  docker_extra_args: []
+  docker_run_as_host_user: false
+  persistent_shell: true
+  lifetime_seconds: 0
+web:
+  backend: <value>
+  search_backend: <value>
+  extract_backend: <value>
+  use_gateway: false
+browser:
+  inactivity_timeout: 0
+  command_timeout: 0
+  record_sessions: false
+  allow_private_urls: false
+  engine: <value>
+  auto_local_for_private_urls: true
+  cdp_url: <value>
+  dialog_policy: <value>
+  dialog_timeout_s: 0
+  camofox:
+    managed_persistence: false
+    user_id: <value>
+    session_key: <value>
+    adopt_existing_tab: false
+  cloud_provider: <value>
+  use_gateway: false
+checkpoints:
+  enabled: false
+  max_snapshots: 0
+  max_total_size_mb: 0
+  max_file_size_mb: 0
+  auto_prune: true
+  retention_days: 0
+  delete_orphans: true
+  min_interval_hours: 0
+file_read_max_chars: 0
+tool_output:
+  max_bytes: 0
+  max_lines: 0
+  max_line_length: 0
+tool_loop_guardrails:
+  warnings_enabled: true
+  hard_stop_enabled: false
+  warn_after:
+    exact_failure: 0
+    same_tool_failure: 0
+    idempotent_no_progress: 0
+  hard_stop_after:
+    exact_failure: 0
+    same_tool_failure: 0
+    idempotent_no_progress: 0
+compression:
+  enabled: true
+  threshold: 0.0
+  target_ratio: 0.0
+  protect_last_n: 0
+  hygiene_hard_message_limit: 0
+  protect_first_n: 0
+  abort_on_summary_failure: false
+prompt_caching:
+  cache_ttl: <value>
+openrouter:
+  response_cache: true
+  response_cache_ttl: 0
+  min_coding_score: 0.0
+bedrock:
+  region: <value>
+  discovery:
+    enabled: true
+    provider_filter: []
+    refresh_interval: 0
+  guardrail:
+    guardrail_identifier: <value>
+    guardrail_version: <value>
+    stream_processing_mode: <value>
+    trace: <value>
+auxiliary:
+  vision:
+    provider: <value>
+    model: <value>
+    base_url: <value>
+    api_key: <value>
+    timeout: 0
+    extra_body: {}
+    download_timeout: 0
+  web_extract:
+    provider: <value>
+    model: <value>
+    base_url: <value>
+    api_key: <value>
+    timeout: 0
+    extra_body: {}
+  compression:
+    provider: <value>
+    model: <value>
+    base_url: <value>
+    api_key: <value>
+    timeout: 0
+    extra_body: {}
+  skills_hub:
+    provider: <value>
+    model: <value>
+    base_url: <value>
+    api_key: <value>
+    timeout: 0
+    extra_body: {}
+  approval:
+    provider: <value>
+    model: <value>
+    base_url: <value>
+    api_key: <value>
+    timeout: 0
+    extra_body: {}
+  mcp:
+    provider: <value>
+    model: <value>
+    base_url: <value>
+    api_key: <value>
+    timeout: 0
+    extra_body: {}
+  title_generation:
+    provider: <value>
+    model: <value>
+    base_url: <value>
+    api_key: <value>
+    timeout: 0
+    extra_body: {}
+  triage_specifier:
+    provider: <value>
+    model: <value>
+    base_url: <value>
+    api_key: <value>
+    timeout: 0
+    extra_body: {}
+  kanban_decomposer:
+    provider: <value>
+    model: <value>
+    base_url: <value>
+    api_key: <value>
+    timeout: 0
+    extra_body: {}
+  profile_describer:
+    provider: <value>
+    model: <value>
+    base_url: <value>
+    api_key: <value>
+    timeout: 0
+    extra_body: {}
+  curator:
+    provider: <value>
+    model: <value>
+    base_url: <value>
+    api_key: <value>
+    timeout: 0
+    extra_body: {}
+  session_search:
+    provider: <value>
+    model: <value>
+    base_url: <value>
+    api_key: <value>
+    timeout: 0
+    extra_body: {}
+    max_concurrency: 0
+display:
+  compact: false
+  personality: <value>
+  resume_display: <value>
+  busy_input_mode: <value>
+  tui_auto_resume_recent: false
+  bell_on_complete: false
+  show_reasoning: false
+  streaming: true
+  timestamps: false
+  final_response_markdown: <value>
+  persistent_output: true
+  persistent_output_max_lines: 0
+  inline_diffs: true
+  file_mutation_verifier: true
+  show_cost: false
+  skin: <value>
+  language: <value>
+  tui_status_indicator: <value>
+  user_message_preview:
+    first_lines: 0
+    last_lines: 0
+  interim_assistant_messages: true
+  tool_progress_command: false
+  tool_progress_overrides: {}
+  tool_preview_length: 0
+  ephemeral_system_ttl: 0
+  platforms: {}
+  runtime_footer:
+    enabled: false
+    fields:
+    - <value>
+    - <value>
+    - <value>
+  copy_shortcut: <value>
+  tool_progress: <value>
+  cleanup_progress: false
+  background_process_notifications: <value>
+dashboard:
+  theme: <value>
+  show_token_analytics: false
+privacy:
+  redact_pii: false
+tts:
+  provider: <value>
+  edge:
+    voice: <value>
+  elevenlabs:
+    voice_id: <value>
+    model_id: <value>
+  openai:
+    model: <value>
+    voice: <value>
+  xai:
+    voice_id: <value>
+    language: <value>
+    sample_rate: 0
+    bit_rate: 0
+  mistral:
+    model: <value>
+    voice_id: <value>
+  neutts:
+    ref_audio: <value>
+    ref_text: <value>
+    model: <value>
+    device: <value>
+  piper:
+    voice: <value>
+  use_gateway: false
+stt:
+  enabled: true
+  provider: <value>
+  local:
+    model: <value>
+    language: <value>
+  openai:
+    model: <value>
+  mistral:
+    model: <value>
+voice:
+  record_key: <value>
+  max_recording_seconds: 0
+  auto_tts: false
+  beep_enabled: true
+  silence_threshold: 0
+  silence_duration: 0.0
+human_delay:
+  mode: <value>
+  min_ms: 0
+  max_ms: 0
+context:
+  engine: <value>
+memory:
+  memory_enabled: true
+  user_profile_enabled: true
+  memory_char_limit: 0
+  user_char_limit: 0
+  provider: <value>
+  nudge_interval: 0
+  flush_min_turns: 0
+delegation:
+  model: <value>
+  provider: <value>
+  base_url: <value>
+  api_key: <value>
+  api_mode: <value>
+  inherit_mcp_toolsets: true
+  max_iterations: 0
+  child_timeout_seconds: 0
+  reasoning_effort: <value>
+  max_concurrent_children: 0
+  max_spawn_depth: 0
+  orchestrator_enabled: true
+  subagent_auto_approve: false
+prefill_messages_file: <value>
+goals:
+  max_turns: 0
+skills:
+  external_dirs: []
+  template_vars: true
+  inline_shell: false
+  inline_shell_timeout: 0
+  guard_agent_created: false
+  creation_nudge_interval: 0
+curator:
+  enabled: true
+  interval_hours: 0
+  min_idle_hours: 0
+  stale_after_days: 0
+  archive_after_days: 0
+  backup:
+    enabled: true
+    keep: 0
+honcho: {}
+timezone: <value>
+slack:
+  require_mention: true
+  free_response_channels: <value>
+  allowed_channels: <value>
+  channel_prompts: {}
+discord:
+  require_mention: true
+  free_response_channels: <value>
+  allowed_channels: <value>
+  auto_thread: true
+  thread_require_mention: false
+  history_backfill: true
+  history_backfill_limit: 0
+  reactions: true
+  channel_prompts: {}
+  dm_role_auth_guild: <value>
+  server_actions: <value>
+  allow_any_attachment: false
+  max_attachment_bytes: 0
+whatsapp: {}
+telegram:
+  reactions: false
+  channel_prompts: {}
+  allowed_chats: <value>
+mattermost:
+  require_mention: true
+  free_response_channels: <value>
+  allowed_channels: <value>
+  channel_prompts: {}
+matrix:
+  require_mention: true
+  free_response_rooms: <value>
+  allowed_rooms: <value>
+approvals:
+  mode: <value>
+  timeout: 0
+  cron_mode: <value>
+  mcp_reload_confirm: true
+  destructive_slash_confirm: true
+command_allowlist:
+- <value>
+- <value>
+- <value>
+quick_commands: {}
+hooks: {}
+hooks_auto_accept: false
+personalities: {}
+security:
+  allow_private_urls: false
+  redact_secrets: true
+  tirith_enabled: true
+  tirith_path: <value>
+  tirith_timeout: 0
+  tirith_fail_open: true
+  website_blocklist:
+    enabled: false
+    domains: []
+    shared_files: []
+  acked_advisories: []
+  allow_lazy_installs: true
+cron:
+  wrap_response: true
+  max_parallel_jobs: <value>
+kanban:
+  dispatch_in_gateway: true
+  dispatch_interval_seconds: 0
+  failure_limit: 0
+  worker_log_rotate_bytes: 0
+  worker_log_backup_count: 0
+  orchestrator_profile: <value>
+  default_assignee: <value>
+  auto_decompose: true
+  auto_decompose_per_tick: 0
+  dispatch_stale_timeout_seconds: 0
+code_execution:
+  mode: <value>
+  timeout: 0
+  max_tool_calls: 0
+logging:
+  level: <value>
+  max_size_mb: 0
+  backup_count: 0
+  memory_monitor:
+    enabled: true
+    interval_seconds: 0
+model_catalog:
+  enabled: true
+  url: <value>
+  ttl_hours: 0
+  providers: {}
+network:
+  force_ipv4: false
+sessions:
+  auto_prune: false
+  retention_days: 0
+  vacuum_after_prune: true
+  min_interval_hours: 0
+onboarding:
+  seen:
+    openclaw_residue_cleanup: true
+    busy_input_prompt: true
+    tool_progress_prompt: true
+updates:
+  pre_update_backup: false
+  backup_keep: 0
+lsp:
+  enabled: true
+  wait_mode: <value>
+  wait_timeout: 0.0
+  install_strategy: <value>
+  servers: {}
+x_search:
+  model: <value>
+  timeout_seconds: 0
+  retries: 0
+_config_version: 0
+session_reset:
+  mode: <value>
+  idle_minutes: 0
+  at_hour: 0
+group_sessions_per_user: true
+streaming:
+  enabled: false
+platform_toolsets:
+  cli:
+  - <value>
+  - <value>
+  - <value>
+  - <value>
+  - <value>
+  - <value>
+  - <value>
+  - <value>
+  - <value>
+  - <value>
+  - <value>
+  - <value>
+  - <value>
+  - <value>
+  - <value>
+  - <value>
+  - <value>
+  - <value>
+  telegram:
+  - <value>
+  discord:
+  - <value>
+  whatsapp:
+  - <value>
+  slack:
+  - <value>
+  signal:
+  - <value>
+  homeassistant:
+  - <value>
+  qqbot:
+  - <value>
+  yuanbao:
+  - <value>
+  teams:
+  - <value>
+  google_chat:
+  - <value>
+known_plugin_toolsets:
+  cli:
+  - <value>

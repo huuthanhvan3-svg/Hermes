@@ -1,0 +1,148 @@
+[
+  {
+    "type": "mcps",
+    "name": "browser-use-mcp-server",
+    "description": "An MCP server that enables AI agents to control web browsers using browser-use.",
+    "install": "browser-use-mcp-server run server --port 8000 --stdio --proxy-port 9000",
+    "env": { "OPENAI_API_KEY": "your-api-key" },
+    "cost": "free-but-needs-openai-key",
+    "priority": 2
+  },
+  {
+    "type": "mcps",
+    "name": "browsermcp",
+    "description": "With Browser MCP, you can use MCP to automate your browser so that AI applications can navigate the web, fill out forms, and more.",
+    "install": "npx @browsermcp/mcp@latest",
+    "env": {},
+    "cost": "free",
+    "priority": 3
+  },
+  {
+    "type": "mcps",
+    "name": "mcp-server-browserbase",
+    "description": "Cloud browser automation using Browserbase and Stagehand.",
+    "install": "npx @browserbasehq/mcp-server-browserbase",
+    "env": { "BROWSERBASE_API_KEY": "", "BROWSERBASE_PROJECT_ID": "", "GEMINI_API_KEY": "" },
+    "cost": "free-tier",
+    "priority": 4
+  },
+  {
+    "type": "mcps",
+    "name": "playwright-mcp-server",
+    "description": "MCP server providing browser automation with Playwright: navigate, screenshot, web scrap, execute JS.",
+    "install": "npx -y @executeautomation/playwright-mcp-server",
+    "env": {},
+    "cost": "free",
+    "priority": 1
+  },
+  {
+    "type": "mcps",
+    "name": "playwright-mcp",
+    "description": "MCP server providing browser automation with Playwright via structured accessibility snapshots.",
+    "install": "npx playwright-mcp",
+    "env": {},
+    "cost": "free",
+    "priority": 2
+  },
+  {
+    "type": "mcps",
+    "name": "chrome-devtools",
+    "description": "MCP server for interacting with Chrome DevTools — browser automation, debugging.",
+    "install": "npx -y chrome-devtools-mcp",
+    "env": {},
+    "cost": "free",
+    "priority": 3
+  },
+  {
+    "type": "mcps",
+    "name": "firecrawl",
+    "description": "Firecrawl MCP: deep web scraping, screenshots, PDF parsing, website crawling.",
+    "install": "npx -y firecrawl-mcp",
+    "env": { "FIRECRAWL_API_KEY": "YOUR-API-KEY" },
+    "cost": "free-tier",
+    "priority": 4
+  },
+  {
+    "type": "mcps",
+    "name": "apify",
+    "description": "Apify MCP: extract data from social media, search engines, maps, e-commerce via ready-made actors.",
+    "install": "npx -y @apify/actors-mcp-server",
+    "env": { "APIFY_TOKEN": "<your-apify-token>" },
+    "cost": "free-tier",
+    "priority": 4
+  },
+  {
+    "type": "mcps",
+    "name": "brightdata",
+    "description": "Bright Data MCP: 60+ tools for web search, scraping, structured data extraction, browser automation with proxy rotation.",
+    "install": "npx -y @brightdata/mcp-server",
+    "env": {},
+    "cost": "free-tier",
+    "priority": 4
+  },
+  {
+    "type": "mcps",
+    "name": "browseract",
+    "description": "BrowserAct cloud browser automation for structured data extraction from Amazon, YouTube, Google Maps, Reddit.",
+    "install": "npx -y @browseract/mcp-server",
+    "env": { "BROWSERACT_API_KEY": "" },
+    "cost": "free-tier",
+    "priority": 4
+  },
+  {
+    "type": "mcps",
+    "name": "web-fetch",
+    "description": "Web content fetching and data extraction capabilities.",
+    "install": "npx -y @web-fetch/mcp-server",
+    "env": {},
+    "cost": "free",
+    "priority": 3
+  },
+  {
+    "type": "skills",
+    "name": "playwright",
+    "description": "Terminal-first browser automation: navigate, screenshot, scrap, form fill, data extraction.",
+    "install": "npx claude-code-templates@latest --skill playwright --yes",
+    "cost": "free"
+  },
+  {
+    "type": "skills",
+    "name": "burp-suite-testing",
+    "description": "Intercept HTTP traffic, Burp Repeater, proxy on :8080, vulnerability scanning.",
+    "install": "Manual: download portswigger.net (requires Java 11+)",
+    "cost": "free"
+  },
+  {
+    "type": "skills",
+    "name": "cf-crawl",
+    "description": "Crawl entire websites using Cloudflare Browser Rendering /crawl API.",
+    "install": "npx claude-code-templates@latest --skill cf-crawl --yes",
+    "cost": "cloudflare-account"
+  },
+  {
+    "type": "skills",
+    "name": "browser-automation",
+    "description": "Browser automation patterns: selectors, waiting strategies, headless vs headed, data extraction.",
+    "install": "npx claude-code-templates@latest --skill browser-automation --yes",
+    "cost": "free"
+  },
+  {
+    "type": "skills",
+    "name": "bright-data-best-practices",
+    "description": "Production-ready Bright Data integrations: proxy pools, rotating sessions, anti-bot patterns.",
+    "install": "npx claude-code-templates@latest --skill bright-data-best-practices --yes",
+    "cost": "brightdata-account"
+  },
+  {
+    "type": "mcps",
+    "name": "explorium",
+    "description": "Explorium MCP — live B2B company and contact data (150M+ businesses, 800M+ professionals).",
+    "cost": "api-key"
+  },
+  {
+    "type": "mcps",
+    "name": "tinyfish",
+    "description": "TinyFish Web Agent: web browsing and data extraction via MCP with stealth profiles.",
+    "cost": "subscription"
+  }
+]

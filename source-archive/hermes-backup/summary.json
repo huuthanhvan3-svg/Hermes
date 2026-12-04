@@ -1,0 +1,284 @@
+{
+  "generated_by": "hermes-agent",
+  "version": "2.0",
+  "updated_at": "2026-05-18T09:38:53+07:00",
+  "totals": {
+    "hermes_skills_with_SKILL_md": 46,
+    "hermes_skill_dirs_total": 84,
+    "aitmpl_catalog_items": 1755,
+    "aitmpl_skills": 842,
+    "ecc_profiles": 5,
+    "ecc_skills_total": 22
+  },
+  "installed_skills": [
+    {
+      "name": "agentic-self-improvement",
+      "size_kb": 16,
+      "description": ""
+    },
+    {
+      "name": "all-tools-master",
+      "size_kb": 3,
+      "description": ""
+    },
+    {
+      "name": "api-and-interface-design",
+      "size_kb": 10,
+      "description": ""
+    },
+    {
+      "name": "artifact-preview",
+      "size_kb": 10,
+      "description": ""
+    },
+    {
+      "name": "browser-testing-with-devtools",
+      "size_kb": 12,
+      "description": ""
+    },
+    {
+      "name": "ci-cd-and-automation",
+      "size_kb": 11,
+      "description": ""
+    },
+    {
+      "name": "code-review-and-quality",
+      "size_kb": 14,
+      "description": ""
+    },
+    {
+      "name": "code-simplification",
+      "size_kb": 13,
+      "description": ""
+    },
+    {
+      "name": "context-engineering",
+      "size_kb": 10,
+      "description": ""
+    },
+    {
+      "name": "debugging-and-error-recovery",
+      "size_kb": 10,
+      "description": ""
+    },
+    {
+      "name": "deep-research",
+      "size_kb": 8,
+      "description": ""
+    },
+    {
+      "name": "defuddle",
+      "size_kb": 1,
+      "description": ""
+    },
+    {
+      "name": "deprecation-and-migration",
+      "size_kb": 8,
+      "description": ""
+    },
+    {
+      "name": "documentation-and-adrs",
+      "size_kb": 8,
+      "description": ""
+    },
+    {
+      "name": "dogfood",
+      "size_kb": 6,
+      "description": ""
+    },
+    {
+      "name": "doubt-driven-development",
+      "size_kb": 16,
+      "description": ""
+    },
+    {
+      "name": "frontend-ui-engineering",
+      "size_kb": 10,
+      "description": ""
+    },
+    {
+      "name": "gh-copilot",
+      "size_kb": 2,
+      "description": ""
+    },
+    {
+      "name": "git-guardrails-claude-code",
+      "size_kb": 2,
+      "description": ""
+    },
+    {
+      "name": "git-workflow-and-versioning",
+      "size_kb": 10,
+      "description": ""
+    },
+    {
+      "name": "idea-refine",
+      "size_kb": 7,
+      "description": ""
+    },
+    {
+      "name": "improve-codebase-architecture",
+      "size_kb": 5,
+      "description": ""
+    },
+    {
+      "name": "incremental-implementation",
+      "size_kb": 8,
+      "description": ""
+    },
+    {
+      "name": "json-canvas",
+      "size_kb": 7,
+      "description": ""
+    },
+    {
+      "name": "obsidian-bases",
+      "size_kb": 12,
+      "description": ""
+    },
+    {
+      "name": "obsidian-cli",
+      "size_kb": 3,
+      "description": ""
+    },
+    {
+      "name": "obsidian-markdown",
+      "size_kb": 5,
+      "description": ""
+    },
+    {
+      "name": "obsidian-vault",
+      "size_kb": 1,
+      "description": ""
+    },
+    {
+      "name": "patent-disclosure-skill",
+      "size_kb": 9,
+      "description": ""
+    },
+    {
+      "name": "performance-optimization",
+      "size_kb": 11,
+      "description": ""
+    },
+    {
+      "name": "planning-and-task-breakdown",
+      "size_kb": 6,
+      "description": ""
+    },
+    {
+      "name": "prototype",
+      "size_kb": 3,
+      "description": ""
+    },
+    {
+      "name": "scaffold-exercises",
+      "size_kb": 3,
+      "description": ""
+    },
+    {
+      "name": "security-and-hardening",
+      "size_kb": 11,
+      "description": ""
+    },
+    {
+      "name": "setup-pre-commit",
+      "size_kb": 2,
+      "description": ""
+    },
+    {
+      "name": "shipping-and-launch",
+      "size_kb": 9,
+      "description": ""
+    },
+    {
+      "name": "software-copyright",
+      "size_kb": 25,
+      "description": ""
+    },
+    {
+      "name": "source-driven-development",
+      "size_kb": 8,
+      "description": ""
+    },
+    {
+      "name": "spec-driven-development",
+      "size_kb": 7,
+      "description": ""
+    },
+    {
+      "name": "tdd",
+      "size_kb": 4,
+      "description": ""
+    },
+    {
+      "name": "test-driven-development",
+      "size_kb": 14,
+      "description": ""
+    },
+    {
+      "name": "triage",
+      "size_kb": 4,
+      "description": ""
+    },
+    {
+      "name": "using-agent-skills",
+      "size_kb": 8,
+      "description": ""
+    },
+    {
+      "name": "write-a-skill",
+      "size_kb": 3,
+      "description": ""
+    },
+    {
+      "name": "yuanbao",
+      "size_kb": 3,
+      "description": ""
+    },
+    {
+      "name": "zoom-out",
+      "size_kb": 0,
+      "description": ""
+    }
+  ],
+  "catalogs": {
+    "aitmpl_full": "references/aitmpl-full-catalog.json",
+    "ecc_index": "references/ecc-skills-index.json",
+    "pg_slot": "references/pg-slot-tools-catalog.json"
+  },
+  "pg_slot_context": {
+    "priority_games": [
+      {
+        "id": 489,
+        "name": "Dragon Fortune",
+        "wr_pct": 83.7
+      },
+      {
+        "id": 475,
+        "name": "Will Firework",
+        "wr_pct": 84.1
+      },
+      {
+        "id": 506,
+        "name": "Cruiser",
+        "wr_pct": 84.5
+      }
+    ],
+    "fake_api_fields": [
+      "normalBet",
+      "levelBet",
+      "MaxBet",
+      "percent",
+      "playNow",
+      "calcBetChance",
+      "dailySeed"
+    ],
+    "real_api_fields": [
+      "percentPlayerWinRate",
+      "winRate",
+      "votes"
+    ],
+    "reverse_eng_strategy": "catch_play_street.pg → intercept network request with page_backref=gameID"
+  }
+}

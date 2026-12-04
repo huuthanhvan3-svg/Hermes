@@ -1,0 +1,54 @@
+{
+  "core-8": {
+    "description": "Cơ bản: coding standards + config",
+    "install": "npx ecc-tools@latest --profile core",
+    "skills": [
+      "coding-standards",
+      "configure-ecc",
+      "continuous-learning",
+      "continuous-learning-v2",
+      "strategic-compact",
+      "verification-loop",
+      "agentic-engineering"
+    ]
+  },
+  "developer-46": {
+    "description": "Developer: TDD + Docker + DB + deploy",
+    "install": "npx ecc-tools@latest --profile developer",
+    "skills": [
+      "tdd-workflow",
+      "deployment-patterns",
+      "database-migrations",
+      "docker-patterns",
+      "blueprint",
+      "autonomous-loops",
+      "continuous-agent-loop"
+    ]
+  },
+  "security-14": {
+    "description": "Security: OWASP + scan + review",
+    "install": "npx ecc-tools@latest --profile security",
+    "skills": [
+      "security-review",
+      "security-scan",
+      "django-security"
+    ]
+  },
+  "ai-engineering-38": {
+    "description": "AI/LLM: agent eval + RAG + LLM opt",
+    "install": "npx ecc-tools@latest --profile ai-engineering",
+    "skills": [
+      "eval-harness",
+      "agentic-engineering",
+      "ai-first-engineering"
+    ]
+  },
+  "research-13": {
+    "description": "Research: eval harness + experiments",
+    "install": "npx ecc-tools@latest --profile research",
+    "skills": [
+      "eval-harness",
+      "weights-and-biases"
+    ]
+  }
+}

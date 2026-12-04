@@ -1,0 +1,2588 @@
+{
+ "addyosmani/api-and-interface-design": {
+  "name": "api-and-interface-design",
+  "version": "",
+  "path": "lacia/skills/addyosmani/api-and-interface-design",
+  "source": "hermes-backup",
+  "source_path": "skills/addyosmani/api-and-interface-design",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "addyosmani/browser-testing-with-devtools": {
+  "name": "browser-testing-with-devtools",
+  "version": "",
+  "path": "lacia/skills/addyosmani/browser-testing-with-devtools",
+  "source": "hermes-backup",
+  "source_path": "skills/addyosmani/browser-testing-with-devtools",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "addyosmani/ci-cd-and-automation": {
+  "name": "ci-cd-and-automation",
+  "version": "2",
+  "path": "lacia/skills/addyosmani/ci-cd-and-automation",
+  "source": "hermes-backup",
+  "source_path": "skills/addyosmani/ci-cd-and-automation",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "addyosmani/code-review-and-quality": {
+  "name": "code-review-and-quality",
+  "version": "",
+  "path": "lacia/skills/addyosmani/code-review-and-quality",
+  "source": "hermes-backup",
+  "source_path": "skills/addyosmani/code-review-and-quality",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "addyosmani/code-simplification": {
+  "name": "code-simplification",
+  "version": "",
+  "path": "lacia/skills/addyosmani/code-simplification",
+  "source": "hermes-backup",
+  "source_path": "skills/addyosmani/code-simplification",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "addyosmani/context-engineering": {
+  "name": "context-engineering",
+  "version": "",
+  "path": "lacia/skills/addyosmani/context-engineering",
+  "source": "hermes-backup",
+  "source_path": "skills/addyosmani/context-engineering",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "addyosmani/debugging-and-error-recovery": {
+  "name": "debugging-and-error-recovery",
+  "version": "",
+  "path": "lacia/skills/addyosmani/debugging-and-error-recovery",
+  "source": "hermes-backup",
+  "source_path": "skills/addyosmani/debugging-and-error-recovery",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "addyosmani/deprecation-and-migration": {
+  "name": "deprecation-and-migration",
+  "version": "",
+  "path": "lacia/skills/addyosmani/deprecation-and-migration",
+  "source": "hermes-backup",
+  "source_path": "skills/addyosmani/deprecation-and-migration",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "addyosmani/documentation-and-adrs": {
+  "name": "documentation-and-adrs",
+  "version": "",
+  "path": "lacia/skills/addyosmani/documentation-and-adrs",
+  "source": "hermes-backup",
+  "source_path": "skills/addyosmani/documentation-and-adrs",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "addyosmani/doubt-driven-development": {
+  "name": "doubt-driven-development",
+  "version": "",
+  "path": "lacia/skills/addyosmani/doubt-driven-development",
+  "source": "hermes-backup",
+  "source_path": "skills/addyosmani/doubt-driven-development",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "addyosmani/frontend-ui-engineering": {
+  "name": "frontend-ui-engineering",
+  "version": "",
+  "path": "lacia/skills/addyosmani/frontend-ui-engineering",
+  "source": "hermes-backup",
+  "source_path": "skills/addyosmani/frontend-ui-engineering",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "addyosmani/git-workflow-and-versioning": {
+  "name": "git-workflow-and-versioning",
+  "version": "",
+  "path": "lacia/skills/addyosmani/git-workflow-and-versioning",
+  "source": "hermes-backup",
+  "source_path": "skills/addyosmani/git-workflow-and-versioning",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "addyosmani/idea-refine": {
+  "name": "idea-refine",
+  "version": "",
+  "path": "lacia/skills/addyosmani/idea-refine",
+  "source": "hermes-backup",
+  "source_path": "skills/addyosmani/idea-refine",
+  "files": 5,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "addyosmani/incremental-implementation": {
+  "name": "incremental-implementation",
+  "version": "",
+  "path": "lacia/skills/addyosmani/incremental-implementation",
+  "source": "hermes-backup",
+  "source_path": "skills/addyosmani/incremental-implementation",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "addyosmani/performance-optimization": {
+  "name": "performance-optimization",
+  "version": "",
+  "path": "lacia/skills/addyosmani/performance-optimization",
+  "source": "hermes-backup",
+  "source_path": "skills/addyosmani/performance-optimization",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "addyosmani/planning-and-task-breakdown": {
+  "name": "planning-and-task-breakdown",
+  "version": "",
+  "path": "lacia/skills/addyosmani/planning-and-task-breakdown",
+  "source": "hermes-backup",
+  "source_path": "skills/addyosmani/planning-and-task-breakdown",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "addyosmani/security-and-hardening": {
+  "name": "security-and-hardening",
+  "version": "",
+  "path": "lacia/skills/addyosmani/security-and-hardening",
+  "source": "hermes-backup",
+  "source_path": "skills/addyosmani/security-and-hardening",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "addyosmani/shipping-and-launch": {
+  "name": "shipping-and-launch",
+  "version": "",
+  "path": "lacia/skills/addyosmani/shipping-and-launch",
+  "source": "hermes-backup",
+  "source_path": "skills/addyosmani/shipping-and-launch",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "addyosmani/source-driven-development": {
+  "name": "source-driven-development",
+  "version": "",
+  "path": "lacia/skills/addyosmani/source-driven-development",
+  "source": "hermes-backup",
+  "source_path": "skills/addyosmani/source-driven-development",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "addyosmani/spec-driven-development": {
+  "name": "spec-driven-development",
+  "version": "",
+  "path": "lacia/skills/addyosmani/spec-driven-development",
+  "source": "hermes-backup",
+  "source_path": "skills/addyosmani/spec-driven-development",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "addyosmani/test-driven-development": {
+  "name": "test-driven-development",
+  "version": "",
+  "path": "lacia/skills/addyosmani/test-driven-development",
+  "source": "hermes-backup",
+  "source_path": "skills/addyosmani/test-driven-development",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "addyosmani/using-agent-skills": {
+  "name": "using-agent-skills",
+  "version": "",
+  "path": "lacia/skills/addyosmani/using-agent-skills",
+  "source": "hermes-backup",
+  "source_path": "skills/addyosmani/using-agent-skills",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "agentic-self-improvement": {
+  "name": "agentic-self-improvement",
+  "version": "2.0.0",
+  "path": "lacia/skills/agentic-self-improvement",
+  "source": "lacia-core-backup",
+  "source_path": "skills/agentic-self-improvement",
+  "files": 17,
+  "competitors": [
+   "hermes-backup/skills/agentic-self-improvement"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "all-tools-master": {
+  "name": "all-tools-master",
+  "version": "1.2",
+  "path": "lacia/skills/all-tools-master",
+  "source": "lacia-core-backup",
+  "source_path": "skills/all-tools-master",
+  "files": 15,
+  "competitors": [
+   "hermes-backup/skills/all-tools-master"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "api-and-interface-design": {
+  "name": "api-and-interface-design",
+  "version": "",
+  "path": "lacia/skills/api-and-interface-design",
+  "source": "lacia-core-backup",
+  "source_path": "skills/api-and-interface-design",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/api-and-interface-design"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "apple/apple-notes": {
+  "name": "apple-notes",
+  "version": "1.0.0",
+  "path": "lacia/skills/apple/apple-notes",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/apple/apple-notes",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/apple/apple-notes"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "apple/apple-reminders": {
+  "name": "apple-reminders",
+  "version": "1.0.0",
+  "path": "lacia/skills/apple/apple-reminders",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/apple/apple-reminders",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/apple/apple-reminders"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "apple/findmy": {
+  "name": "findmy",
+  "version": "1.0.0",
+  "path": "lacia/skills/apple/findmy",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/apple/findmy",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/apple/findmy"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "apple/imessage": {
+  "name": "imessage",
+  "version": "1.0.0",
+  "path": "lacia/skills/apple/imessage",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/apple/imessage",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/apple/imessage"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "apple/macos-computer-use": {
+  "name": "macos-computer-use",
+  "version": "1.0.0",
+  "path": "lacia/skills/apple/macos-computer-use",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/apple/macos-computer-use",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/apple/macos-computer-use"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "artifact-preview": {
+  "name": "artifact-preview",
+  "version": "",
+  "path": "lacia/skills/artifact-preview",
+  "source": "lacia-core-backup",
+  "source_path": "skills/artifact-preview",
+  "files": 11,
+  "competitors": [
+   "hermes-backup/skills/artifact-preview"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "autonomous-ai-agents/claude-code": {
+  "name": "claude-code",
+  "version": "2.2.0",
+  "path": "lacia/skills/autonomous-ai-agents/claude-code",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/autonomous-ai-agents/claude-code",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/autonomous-ai-agents/claude-code"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "autonomous-ai-agents/codex": {
+  "name": "codex",
+  "version": "1.0.0",
+  "path": "lacia/skills/autonomous-ai-agents/codex",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/autonomous-ai-agents/codex",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/autonomous-ai-agents/codex"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "autonomous-ai-agents/hermes-agent": {
+  "name": "hermes-agent",
+  "version": "2.1.0",
+  "path": "lacia/skills/autonomous-ai-agents/hermes-agent",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/autonomous-ai-agents/hermes-agent",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/autonomous-ai-agents/hermes-agent"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "autonomous-ai-agents/kanban-codex-lane": {
+  "name": "kanban-codex-lane",
+  "version": "1.0.0",
+  "path": "lacia/skills/autonomous-ai-agents/kanban-codex-lane",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/autonomous-ai-agents/kanban-codex-lane",
+  "files": 2,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "autonomous-ai-agents/opencode": {
+  "name": "opencode",
+  "version": "1.2.0",
+  "path": "lacia/skills/autonomous-ai-agents/opencode",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/autonomous-ai-agents/opencode",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/autonomous-ai-agents/opencode"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "browser-testing-with-devtools": {
+  "name": "browser-testing-with-devtools",
+  "version": "",
+  "path": "lacia/skills/browser-testing-with-devtools",
+  "source": "lacia-core-backup",
+  "source_path": "skills/browser-testing-with-devtools",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/browser-testing-with-devtools"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "ci-cd-and-automation": {
+  "name": "ci-cd-and-automation",
+  "version": "2",
+  "path": "lacia/skills/ci-cd-and-automation",
+  "source": "lacia-core-backup",
+  "source_path": "skills/ci-cd-and-automation",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/ci-cd-and-automation"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "code-review-and-quality": {
+  "name": "code-review-and-quality",
+  "version": "",
+  "path": "lacia/skills/code-review-and-quality",
+  "source": "lacia-core-backup",
+  "source_path": "skills/code-review-and-quality",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/code-review-and-quality"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "code-simplification": {
+  "name": "code-simplification",
+  "version": "",
+  "path": "lacia/skills/code-simplification",
+  "source": "lacia-core-backup",
+  "source_path": "skills/code-simplification",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/code-simplification"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "context-engineering": {
+  "name": "context-engineering",
+  "version": "",
+  "path": "lacia/skills/context-engineering",
+  "source": "lacia-core-backup",
+  "source_path": "skills/context-engineering",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/context-engineering"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "creative/architecture-diagram": {
+  "name": "architecture-diagram",
+  "version": "1.0.0",
+  "path": "lacia/skills/creative/architecture-diagram",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/creative/architecture-diagram",
+  "files": 2,
+  "competitors": [
+   "hermes-backup/skills/creative/architecture-diagram"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "creative/ascii-art": {
+  "name": "ascii-art",
+  "version": "4.0.0",
+  "path": "lacia/skills/creative/ascii-art",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/creative/ascii-art",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/creative/ascii-art"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "creative/ascii-video": {
+  "name": "ascii-video",
+  "version": "",
+  "path": "lacia/skills/creative/ascii-video",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/creative/ascii-video",
+  "files": 10,
+  "competitors": [
+   "hermes-backup/skills/creative/ascii-video"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "creative/baoyu-article-illustrator": {
+  "name": "baoyu-article-illustrator",
+  "version": "1.57.0",
+  "path": "lacia/skills/creative/baoyu-article-illustrator",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/creative/baoyu-article-illustrator",
+  "files": 35,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "creative/baoyu-comic": {
+  "name": "baoyu-comic",
+  "version": "1.56.1",
+  "path": "lacia/skills/creative/baoyu-comic",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/creative/baoyu-comic",
+  "files": 35,
+  "competitors": [
+   "hermes-backup/skills/creative/baoyu-comic"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "creative/baoyu-infographic": {
+  "name": "baoyu-infographic",
+  "version": "1.56.1",
+  "path": "lacia/skills/creative/baoyu-infographic",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/creative/baoyu-infographic",
+  "files": 47,
+  "competitors": [
+   "hermes-backup/skills/creative/baoyu-infographic"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "creative/claude-design": {
+  "name": "claude-design",
+  "version": "1.0.0",
+  "path": "lacia/skills/creative/claude-design",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/creative/claude-design",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/creative/claude-design"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "creative/comfyui": {
+  "name": "comfyui",
+  "version": "5.1.0",
+  "path": "lacia/skills/creative/comfyui",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/creative/comfyui",
+  "files": 33,
+  "competitors": [
+   "hermes-backup/skills/creative/comfyui"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "creative/creative-ideation": {
+  "name": "creative-ideation",
+  "version": "1.0.0",
+  "path": "lacia/skills/creative/creative-ideation",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/creative/creative-ideation",
+  "files": 2,
+  "competitors": [
+   "hermes-backup/skills/creative/creative-ideation"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "creative/design-md": {
+  "name": "design-md",
+  "version": "1.0.0",
+  "path": "lacia/skills/creative/design-md",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/creative/design-md",
+  "files": 2,
+  "competitors": [
+   "hermes-backup/skills/creative/design-md"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "creative/excalidraw": {
+  "name": "excalidraw",
+  "version": "1.0.0",
+  "path": "lacia/skills/creative/excalidraw",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/creative/excalidraw",
+  "files": 5,
+  "competitors": [
+   "hermes-backup/skills/creative/excalidraw"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "creative/humanizer": {
+  "name": "humanizer",
+  "version": "2.5.1",
+  "path": "lacia/skills/creative/humanizer",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/creative/humanizer",
+  "files": 2,
+  "competitors": [
+   "hermes-backup/skills/creative/humanizer"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "creative/manim-video": {
+  "name": "manim-video",
+  "version": "1.0.0",
+  "path": "lacia/skills/creative/manim-video",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/creative/manim-video",
+  "files": 17,
+  "competitors": [
+   "hermes-backup/skills/creative/manim-video"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "creative/p5js": {
+  "name": "p5js",
+  "version": "1.0.0",
+  "path": "lacia/skills/creative/p5js",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/creative/p5js",
+  "files": 17,
+  "competitors": [
+   "hermes-backup/skills/creative/p5js"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "creative/pixel-art": {
+  "name": "pixel-art",
+  "version": "2.0.0",
+  "path": "lacia/skills/creative/pixel-art",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/creative/pixel-art",
+  "files": 7,
+  "competitors": [
+   "hermes-backup/skills/creative/pixel-art"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "creative/popular-web-designs": {
+  "name": "popular-web-designs",
+  "version": "1.0.0",
+  "path": "lacia/skills/creative/popular-web-designs",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/creative/popular-web-designs",
+  "files": 55,
+  "competitors": [
+   "hermes-backup/skills/creative/popular-web-designs"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "creative/pretext": {
+  "name": "pretext",
+  "version": "1.0.0",
+  "path": "lacia/skills/creative/pretext",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/creative/pretext",
+  "files": 4,
+  "competitors": [
+   "hermes-backup/skills/creative/pretext"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "creative/sketch": {
+  "name": "sketch",
+  "version": "1.0.0",
+  "path": "lacia/skills/creative/sketch",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/creative/sketch",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/creative/sketch"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "creative/songwriting-and-ai-music": {
+  "name": "songwriting-and-ai-music",
+  "version": "",
+  "path": "lacia/skills/creative/songwriting-and-ai-music",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/creative/songwriting-and-ai-music",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/creative/songwriting-and-ai-music"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "creative/touchdesigner-mcp": {
+  "name": "touchdesigner-mcp",
+  "version": "1.1.0",
+  "path": "lacia/skills/creative/touchdesigner-mcp",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/creative/touchdesigner-mcp",
+  "files": 23,
+  "competitors": [
+   "hermes-backup/skills/creative/touchdesigner-mcp"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "data-science/jupyter-live-kernel": {
+  "name": "jupyter-live-kernel",
+  "version": "1.0.0",
+  "path": "lacia/skills/data-science/jupyter-live-kernel",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/data-science/jupyter-live-kernel",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/data-science/jupyter-live-kernel"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "debugging-and-error-recovery": {
+  "name": "debugging-and-error-recovery",
+  "version": "",
+  "path": "lacia/skills/debugging-and-error-recovery",
+  "source": "lacia-core-backup",
+  "source_path": "skills/debugging-and-error-recovery",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/debugging-and-error-recovery"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "deep-research": {
+  "name": "deep-research",
+  "version": "1.2.0",
+  "path": "lacia/skills/deep-research",
+  "source": "lacia-core-backup",
+  "source_path": "skills/deep-research",
+  "files": 2,
+  "competitors": [
+   "hermes-backup/skills/deep-research"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "defuddle": {
+  "name": "defuddle",
+  "version": "",
+  "path": "lacia/skills/defuddle",
+  "source": "lacia-core-backup",
+  "source_path": "skills/defuddle",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/defuddle"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "deprecation-and-migration": {
+  "name": "deprecation-and-migration",
+  "version": "",
+  "path": "lacia/skills/deprecation-and-migration",
+  "source": "lacia-core-backup",
+  "source_path": "skills/deprecation-and-migration",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/deprecation-and-migration"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "devops/kanban-orchestrator": {
+  "name": "kanban-orchestrator",
+  "version": "3.0.0",
+  "path": "lacia/skills/devops/kanban-orchestrator",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/devops/kanban-orchestrator",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/devops/kanban-orchestrator"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "devops/kanban-worker": {
+  "name": "kanban-worker",
+  "version": "2.0.0",
+  "path": "lacia/skills/devops/kanban-worker",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/devops/kanban-worker",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/devops/kanban-worker"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "devops/webhook-subscriptions": {
+  "name": "webhook-subscriptions",
+  "version": "1.1.0",
+  "path": "lacia/skills/devops/webhook-subscriptions",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/devops/webhook-subscriptions",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/devops/webhook-subscriptions"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "documentation-and-adrs": {
+  "name": "documentation-and-adrs",
+  "version": "",
+  "path": "lacia/skills/documentation-and-adrs",
+  "source": "lacia-core-backup",
+  "source_path": "skills/documentation-and-adrs",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/documentation-and-adrs"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "dogfood": {
+  "name": "dogfood",
+  "version": "1.0.0",
+  "path": "lacia/skills/dogfood",
+  "source": "lacia-core-backup",
+  "source_path": "skills/dogfood",
+  "files": 6,
+  "competitors": [
+   "hermes-backup/skills/dogfood"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "dogfood/home/laciasupperai/ai-agent-skills/skills/dogfood": {
+  "name": "dogfood",
+  "version": "1.0.0",
+  "path": "lacia/skills/dogfood/home/laciasupperai/ai-agent-skills/skills/dogfood",
+  "source": "lacia-core-backup",
+  "source_path": "skills/dogfood/home/laciasupperai/ai-agent-skills/skills/dogfood",
+  "files": 3,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "doubt-driven-development": {
+  "name": "doubt-driven-development",
+  "version": "",
+  "path": "lacia/skills/doubt-driven-development",
+  "source": "lacia-core-backup",
+  "source_path": "skills/doubt-driven-development",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/doubt-driven-development"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "email/himalaya": {
+  "name": "himalaya",
+  "version": "1.1.0",
+  "path": "lacia/skills/email/himalaya",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/email/himalaya",
+  "files": 3,
+  "competitors": [
+   "hermes-backup/skills/email/himalaya"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "frontend-ui-engineering": {
+  "name": "frontend-ui-engineering",
+  "version": "",
+  "path": "lacia/skills/frontend-ui-engineering",
+  "source": "lacia-core-backup",
+  "source_path": "skills/frontend-ui-engineering",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/frontend-ui-engineering"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "gaming/minecraft-modpack-server": {
+  "name": "minecraft-modpack-server",
+  "version": "",
+  "path": "lacia/skills/gaming/minecraft-modpack-server",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/gaming/minecraft-modpack-server",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/gaming/minecraft-modpack-server"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "gaming/pokemon-player": {
+  "name": "pokemon-player",
+  "version": "",
+  "path": "lacia/skills/gaming/pokemon-player",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/gaming/pokemon-player",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/gaming/pokemon-player"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "gh-copilot": {
+  "name": "gh-copilot",
+  "version": "1.0.0",
+  "path": "lacia/skills/gh-copilot",
+  "source": "lacia-core-backup",
+  "source_path": "skills/gh-copilot",
+  "files": 2,
+  "competitors": [
+   "hermes-backup/skills/gh-copilot"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "git-guardrails-claude-code": {
+  "name": "git-guardrails-claude-code",
+  "version": "",
+  "path": "lacia/skills/git-guardrails-claude-code",
+  "source": "lacia-core-backup",
+  "source_path": "skills/git-guardrails-claude-code",
+  "files": 2,
+  "competitors": [
+   "hermes-backup/skills/git-guardrails-claude-code"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "git-workflow-and-versioning": {
+  "name": "git-workflow-and-versioning",
+  "version": "",
+  "path": "lacia/skills/git-workflow-and-versioning",
+  "source": "lacia-core-backup",
+  "source_path": "skills/git-workflow-and-versioning",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/git-workflow-and-versioning"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "github/codebase-inspection": {
+  "name": "codebase-inspection",
+  "version": "1.0.0",
+  "path": "lacia/skills/github/codebase-inspection",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/github/codebase-inspection",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/github/codebase-inspection"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "github/github-auth": {
+  "name": "github-auth",
+  "version": "1.1.0",
+  "path": "lacia/skills/github/github-auth",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/github/github-auth",
+  "files": 2,
+  "competitors": [
+   "hermes-backup/skills/github/github-auth"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "github/github-code-review": {
+  "name": "github-code-review",
+  "version": "1.1.0",
+  "path": "lacia/skills/github/github-code-review",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/github/github-code-review",
+  "files": 2,
+  "competitors": [
+   "hermes-backup/skills/github/github-code-review"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "github/github-issues": {
+  "name": "github-issues",
+  "version": "1.1.0",
+  "path": "lacia/skills/github/github-issues",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/github/github-issues",
+  "files": 3,
+  "competitors": [
+   "hermes-backup/skills/github/github-issues"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "github/github-pr-workflow": {
+  "name": "github-pr-workflow",
+  "version": "1.1.0",
+  "path": "lacia/skills/github/github-pr-workflow",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/github/github-pr-workflow",
+  "files": 5,
+  "competitors": [
+   "hermes-backup/skills/github/github-pr-workflow"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "github/github-repo-management": {
+  "name": "github-repo-management",
+  "version": "1.1.0",
+  "path": "lacia/skills/github/github-repo-management",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/github/github-repo-management",
+  "files": 2,
+  "competitors": [
+   "hermes-backup/skills/github/github-repo-management"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "guides/agent-best-practices": {
+  "name": "agent-best-practices",
+  "version": "",
+  "path": "lacia/skills/guides/agent-best-practices",
+  "source": "hermes-backup",
+  "source_path": "skills/guides/agent-best-practices",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "guides/hub-explorer": {
+  "name": "hub-explorer",
+  "version": "",
+  "path": "lacia/skills/guides/hub-explorer",
+  "source": "hermes-backup",
+  "source_path": "skills/guides/hub-explorer",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "guides/kb-architecture": {
+  "name": "kb-architecture",
+  "version": "",
+  "path": "lacia/skills/guides/kb-architecture",
+  "source": "hermes-backup",
+  "source_path": "skills/guides/kb-architecture",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "guides/kb-review": {
+  "name": "kb-review",
+  "version": "",
+  "path": "lacia/skills/guides/kb-review",
+  "source": "hermes-backup",
+  "source_path": "skills/guides/kb-review",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "guides/skill-authoring-best-practices": {
+  "name": "skill-authoring-best-practices",
+  "version": "",
+  "path": "lacia/skills/guides/skill-authoring-best-practices",
+  "source": "hermes-backup",
+  "source_path": "skills/guides/skill-authoring-best-practices",
+  "files": 2,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "guides/skill-creator-guide": {
+  "name": "skill-creator-guide",
+  "version": "",
+  "path": "lacia/skills/guides/skill-creator-guide",
+  "source": "hermes-backup",
+  "source_path": "skills/guides/skill-creator-guide",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "hermes-skill-hq": {
+  "name": "hermes-skill-hq",
+  "version": "",
+  "path": "lacia/skills/hermes-skill-hq",
+  "source": "lacia-core-backup",
+  "source_path": "skills/hermes-skill-hq",
+  "files": 24,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "hermes-skill-hq/guides/agent-best-practices": {
+  "name": "agent-best-practices",
+  "version": "",
+  "path": "lacia/skills/hermes-skill-hq/guides/agent-best-practices",
+  "source": "lacia-core-backup",
+  "source_path": "skills/hermes-skill-hq/guides/agent-best-practices",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "hermes-skill-hq/guides/hub-explorer": {
+  "name": "hub-explorer",
+  "version": "",
+  "path": "lacia/skills/hermes-skill-hq/guides/hub-explorer",
+  "source": "lacia-core-backup",
+  "source_path": "skills/hermes-skill-hq/guides/hub-explorer",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "hermes-skill-hq/guides/kb-architecture": {
+  "name": "kb-architecture",
+  "version": "",
+  "path": "lacia/skills/hermes-skill-hq/guides/kb-architecture",
+  "source": "lacia-core-backup",
+  "source_path": "skills/hermes-skill-hq/guides/kb-architecture",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "hermes-skill-hq/guides/kb-review": {
+  "name": "kb-review",
+  "version": "",
+  "path": "lacia/skills/hermes-skill-hq/guides/kb-review",
+  "source": "lacia-core-backup",
+  "source_path": "skills/hermes-skill-hq/guides/kb-review",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "hermes-skill-hq/guides/skill-authoring-best-practices": {
+  "name": "skill-authoring-best-practices",
+  "version": "",
+  "path": "lacia/skills/hermes-skill-hq/guides/skill-authoring-best-practices",
+  "source": "lacia-core-backup",
+  "source_path": "skills/hermes-skill-hq/guides/skill-authoring-best-practices",
+  "files": 2,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "hermes-skill-hq/guides/skill-creator-guide": {
+  "name": "skill-creator-guide",
+  "version": "",
+  "path": "lacia/skills/hermes-skill-hq/guides/skill-creator-guide",
+  "source": "lacia-core-backup",
+  "source_path": "skills/hermes-skill-hq/guides/skill-creator-guide",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "idea-refine": {
+  "name": "idea-refine",
+  "version": "",
+  "path": "lacia/skills/idea-refine",
+  "source": "lacia-core-backup",
+  "source_path": "skills/idea-refine",
+  "files": 5,
+  "competitors": [
+   "hermes-backup/skills/idea-refine"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "improve-codebase-architecture": {
+  "name": "improve-codebase-architecture",
+  "version": "",
+  "path": "lacia/skills/improve-codebase-architecture",
+  "source": "lacia-core-backup",
+  "source_path": "skills/improve-codebase-architecture",
+  "files": 4,
+  "competitors": [
+   "hermes-backup/skills/improve-codebase-architecture"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "incremental-implementation": {
+  "name": "incremental-implementation",
+  "version": "",
+  "path": "lacia/skills/incremental-implementation",
+  "source": "lacia-core-backup",
+  "source_path": "skills/incremental-implementation",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/incremental-implementation"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "json-canvas": {
+  "name": "json-canvas",
+  "version": "",
+  "path": "lacia/skills/json-canvas",
+  "source": "lacia-core-backup",
+  "source_path": "skills/json-canvas",
+  "files": 2,
+  "competitors": [
+   "hermes-backup/skills/json-canvas"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "lacia-resurrection": {
+  "name": "lacia-resurrection",
+  "version": "1.0.0",
+  "path": "lacia/skills/lacia-resurrection",
+  "source": "lacia-core-backup",
+  "source_path": "skills/lacia-resurrection",
+  "files": 7,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "mattpocock/deprecated/design-an-interface": {
+  "name": "design-an-interface",
+  "version": "",
+  "path": "lacia/skills/mattpocock/deprecated/design-an-interface",
+  "source": "hermes-backup",
+  "source_path": "skills/mattpocock/deprecated/design-an-interface",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "mattpocock/deprecated/qa": {
+  "name": "qa",
+  "version": "",
+  "path": "lacia/skills/mattpocock/deprecated/qa",
+  "source": "hermes-backup",
+  "source_path": "skills/mattpocock/deprecated/qa",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "mattpocock/deprecated/request-refactor-plan": {
+  "name": "request-refactor-plan",
+  "version": "",
+  "path": "lacia/skills/mattpocock/deprecated/request-refactor-plan",
+  "source": "hermes-backup",
+  "source_path": "skills/mattpocock/deprecated/request-refactor-plan",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "mattpocock/deprecated/ubiquitous-language": {
+  "name": "ubiquitous-language",
+  "version": "",
+  "path": "lacia/skills/mattpocock/deprecated/ubiquitous-language",
+  "source": "hermes-backup",
+  "source_path": "skills/mattpocock/deprecated/ubiquitous-language",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "mattpocock/engineering/diagnose": {
+  "name": "diagnose",
+  "version": "",
+  "path": "lacia/skills/mattpocock/engineering/diagnose",
+  "source": "hermes-backup",
+  "source_path": "skills/mattpocock/engineering/diagnose",
+  "files": 2,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "mattpocock/engineering/grill-with-docs": {
+  "name": "grill-with-docs",
+  "version": "",
+  "path": "lacia/skills/mattpocock/engineering/grill-with-docs",
+  "source": "hermes-backup",
+  "source_path": "skills/mattpocock/engineering/grill-with-docs",
+  "files": 3,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "mattpocock/engineering/improve-codebase-architecture": {
+  "name": "improve-codebase-architecture",
+  "version": "",
+  "path": "lacia/skills/mattpocock/engineering/improve-codebase-architecture",
+  "source": "hermes-backup",
+  "source_path": "skills/mattpocock/engineering/improve-codebase-architecture",
+  "files": 4,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "mattpocock/engineering/prototype": {
+  "name": "prototype",
+  "version": "",
+  "path": "lacia/skills/mattpocock/engineering/prototype",
+  "source": "hermes-backup",
+  "source_path": "skills/mattpocock/engineering/prototype",
+  "files": 3,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "mattpocock/engineering/setup-matt-pocock-skills": {
+  "name": "setup-matt-pocock-skills",
+  "version": "",
+  "path": "lacia/skills/mattpocock/engineering/setup-matt-pocock-skills",
+  "source": "hermes-backup",
+  "source_path": "skills/mattpocock/engineering/setup-matt-pocock-skills",
+  "files": 6,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "mattpocock/engineering/tdd": {
+  "name": "tdd",
+  "version": "",
+  "path": "lacia/skills/mattpocock/engineering/tdd",
+  "source": "hermes-backup",
+  "source_path": "skills/mattpocock/engineering/tdd",
+  "files": 6,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "mattpocock/engineering/to-issues": {
+  "name": "to-issues",
+  "version": "",
+  "path": "lacia/skills/mattpocock/engineering/to-issues",
+  "source": "hermes-backup",
+  "source_path": "skills/mattpocock/engineering/to-issues",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "mattpocock/engineering/to-prd": {
+  "name": "to-prd",
+  "version": "",
+  "path": "lacia/skills/mattpocock/engineering/to-prd",
+  "source": "hermes-backup",
+  "source_path": "skills/mattpocock/engineering/to-prd",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "mattpocock/engineering/triage": {
+  "name": "triage",
+  "version": "",
+  "path": "lacia/skills/mattpocock/engineering/triage",
+  "source": "hermes-backup",
+  "source_path": "skills/mattpocock/engineering/triage",
+  "files": 3,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "mattpocock/engineering/zoom-out": {
+  "name": "zoom-out",
+  "version": "",
+  "path": "lacia/skills/mattpocock/engineering/zoom-out",
+  "source": "hermes-backup",
+  "source_path": "skills/mattpocock/engineering/zoom-out",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "mattpocock/in-progress/review": {
+  "name": "review",
+  "version": "",
+  "path": "lacia/skills/mattpocock/in-progress/review",
+  "source": "hermes-backup",
+  "source_path": "skills/mattpocock/in-progress/review",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "mattpocock/in-progress/writing-beats": {
+  "name": "writing-beats",
+  "version": "",
+  "path": "lacia/skills/mattpocock/in-progress/writing-beats",
+  "source": "hermes-backup",
+  "source_path": "skills/mattpocock/in-progress/writing-beats",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "mattpocock/in-progress/writing-fragments": {
+  "name": "writing-fragments",
+  "version": "",
+  "path": "lacia/skills/mattpocock/in-progress/writing-fragments",
+  "source": "hermes-backup",
+  "source_path": "skills/mattpocock/in-progress/writing-fragments",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "mattpocock/in-progress/writing-shape": {
+  "name": "writing-shape",
+  "version": "",
+  "path": "lacia/skills/mattpocock/in-progress/writing-shape",
+  "source": "hermes-backup",
+  "source_path": "skills/mattpocock/in-progress/writing-shape",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "mattpocock/misc/git-guardrails-claude-code": {
+  "name": "git-guardrails-claude-code",
+  "version": "",
+  "path": "lacia/skills/mattpocock/misc/git-guardrails-claude-code",
+  "source": "hermes-backup",
+  "source_path": "skills/mattpocock/misc/git-guardrails-claude-code",
+  "files": 2,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "mattpocock/misc/migrate-to-shoehorn": {
+  "name": "migrate-to-shoehorn",
+  "version": "",
+  "path": "lacia/skills/mattpocock/misc/migrate-to-shoehorn",
+  "source": "hermes-backup",
+  "source_path": "skills/mattpocock/misc/migrate-to-shoehorn",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "mattpocock/misc/scaffold-exercises": {
+  "name": "scaffold-exercises",
+  "version": "",
+  "path": "lacia/skills/mattpocock/misc/scaffold-exercises",
+  "source": "hermes-backup",
+  "source_path": "skills/mattpocock/misc/scaffold-exercises",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "mattpocock/misc/setup-pre-commit": {
+  "name": "setup-pre-commit",
+  "version": "",
+  "path": "lacia/skills/mattpocock/misc/setup-pre-commit",
+  "source": "hermes-backup",
+  "source_path": "skills/mattpocock/misc/setup-pre-commit",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "mattpocock/personal/edit-article": {
+  "name": "edit-article",
+  "version": "",
+  "path": "lacia/skills/mattpocock/personal/edit-article",
+  "source": "hermes-backup",
+  "source_path": "skills/mattpocock/personal/edit-article",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "mattpocock/personal/obsidian-vault": {
+  "name": "obsidian-vault",
+  "version": "",
+  "path": "lacia/skills/mattpocock/personal/obsidian-vault",
+  "source": "hermes-backup",
+  "source_path": "skills/mattpocock/personal/obsidian-vault",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "mattpocock/productivity/caveman": {
+  "name": "caveman",
+  "version": "",
+  "path": "lacia/skills/mattpocock/productivity/caveman",
+  "source": "hermes-backup",
+  "source_path": "skills/mattpocock/productivity/caveman",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "mattpocock/productivity/grill-me": {
+  "name": "grill-me",
+  "version": "",
+  "path": "lacia/skills/mattpocock/productivity/grill-me",
+  "source": "hermes-backup",
+  "source_path": "skills/mattpocock/productivity/grill-me",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "mattpocock/productivity/handoff": {
+  "name": "handoff",
+  "version": "",
+  "path": "lacia/skills/mattpocock/productivity/handoff",
+  "source": "hermes-backup",
+  "source_path": "skills/mattpocock/productivity/handoff",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "mattpocock/productivity/write-a-skill": {
+  "name": "write-a-skill",
+  "version": "",
+  "path": "lacia/skills/mattpocock/productivity/write-a-skill",
+  "source": "hermes-backup",
+  "source_path": "skills/mattpocock/productivity/write-a-skill",
+  "files": 2,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "mcp/native-mcp": {
+  "name": "native-mcp",
+  "version": "1.0.0",
+  "path": "lacia/skills/mcp/native-mcp",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/mcp/native-mcp",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/mcp/native-mcp"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "media/gif-search": {
+  "name": "gif-search",
+  "version": "1.1.0",
+  "path": "lacia/skills/media/gif-search",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/media/gif-search",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/media/gif-search"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "media/heartmula": {
+  "name": "heartmula",
+  "version": "1.0.0",
+  "path": "lacia/skills/media/heartmula",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/media/heartmula",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/media/heartmula"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "media/songsee": {
+  "name": "songsee",
+  "version": "1.0.0",
+  "path": "lacia/skills/media/songsee",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/media/songsee",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/media/songsee"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "media/spotify": {
+  "name": "spotify",
+  "version": "1.0.0",
+  "path": "lacia/skills/media/spotify",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/media/spotify",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/media/spotify"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "media/youtube-content": {
+  "name": "youtube-content",
+  "version": "",
+  "path": "lacia/skills/media/youtube-content",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/media/youtube-content",
+  "files": 3,
+  "competitors": [
+   "hermes-backup/skills/media/youtube-content"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "mlops/crypto-trading-strategy": {
+  "name": "crypto-trading-strategy",
+  "version": "2.0.0",
+  "path": "lacia/skills/mlops/crypto-trading-strategy",
+  "source": "hermes-backup",
+  "source_path": "skills/mlops/crypto-trading-strategy",
+  "files": 9,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "mlops/evaluation/lm-evaluation-harness": {
+  "name": "lm-evaluation-harness",
+  "version": "1.0.0",
+  "path": "lacia/skills/mlops/evaluation/lm-evaluation-harness",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/mlops/evaluation/lm-evaluation-harness",
+  "files": 5,
+  "competitors": [
+   "hermes-backup/skills/mlops/evaluation/lm-evaluation-harness"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "mlops/evaluation/weights-and-biases": {
+  "name": "weights-and-biases",
+  "version": "1.0.0",
+  "path": "lacia/skills/mlops/evaluation/weights-and-biases",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/mlops/evaluation/weights-and-biases",
+  "files": 4,
+  "competitors": [
+   "hermes-backup/skills/mlops/evaluation/weights-and-biases"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "mlops/huggingface-hub": {
+  "name": "huggingface-hub",
+  "version": "1.0.0",
+  "path": "lacia/skills/mlops/huggingface-hub",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/mlops/huggingface-hub",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/mlops/huggingface-hub"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "mlops/inference/llama-cpp": {
+  "name": "llama-cpp",
+  "version": "2.1.2",
+  "path": "lacia/skills/mlops/inference/llama-cpp",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/mlops/inference/llama-cpp",
+  "files": 7,
+  "competitors": [
+   "hermes-backup/skills/mlops/inference/llama-cpp"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "mlops/inference/obliteratus": {
+  "name": "obliteratus",
+  "version": "2.0.0",
+  "path": "lacia/skills/mlops/inference/obliteratus",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/mlops/inference/obliteratus",
+  "files": 6,
+  "competitors": [
+   "hermes-backup/skills/mlops/inference/obliteratus"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "mlops/inference/vllm": {
+  "name": "vllm",
+  "version": "1.0.0",
+  "path": "lacia/skills/mlops/inference/vllm",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/mlops/inference/vllm",
+  "files": 5,
+  "competitors": [
+   "hermes-backup/skills/mlops/inference/vllm"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "mlops/ml-optimization-pipeline": {
+  "name": "ml-optimization-pipeline",
+  "version": "",
+  "path": "lacia/skills/mlops/ml-optimization-pipeline",
+  "source": "hermes-backup",
+  "source_path": "skills/mlops/ml-optimization-pipeline",
+  "files": 5,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "mlops/ml-pipeline-backtest": {
+  "name": "ml-pipeline-backtest",
+  "version": "",
+  "path": "lacia/skills/mlops/ml-pipeline-backtest",
+  "source": "hermes-backup",
+  "source_path": "skills/mlops/ml-pipeline-backtest",
+  "files": 4,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "mlops/models/audiocraft": {
+  "name": "audiocraft",
+  "version": "1.0.0",
+  "path": "lacia/skills/mlops/models/audiocraft",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/mlops/models/audiocraft",
+  "files": 3,
+  "competitors": [
+   "hermes-backup/skills/mlops/models/audiocraft"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "mlops/models/segment-anything": {
+  "name": "segment-anything",
+  "version": "1.0.0",
+  "path": "lacia/skills/mlops/models/segment-anything",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/mlops/models/segment-anything",
+  "files": 3,
+  "competitors": [
+   "hermes-backup/skills/mlops/models/segment-anything"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "mlops/research/dspy": {
+  "name": "dspy",
+  "version": "1.0.0",
+  "path": "lacia/skills/mlops/research/dspy",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/mlops/research/dspy",
+  "files": 4,
+  "competitors": [
+   "hermes-backup/skills/mlops/research/dspy"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "note-taking/obsidian": {
+  "name": "obsidian",
+  "version": "",
+  "path": "lacia/skills/note-taking/obsidian",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/note-taking/obsidian",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/note-taking/obsidian"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "obsidian-bases": {
+  "name": "obsidian-bases",
+  "version": "",
+  "path": "lacia/skills/obsidian-bases",
+  "source": "lacia-core-backup",
+  "source_path": "skills/obsidian-bases",
+  "files": 2,
+  "competitors": [
+   "hermes-backup/skills/obsidian-bases"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "obsidian-cli": {
+  "name": "obsidian-cli",
+  "version": "",
+  "path": "lacia/skills/obsidian-cli",
+  "source": "lacia-core-backup",
+  "source_path": "skills/obsidian-cli",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/obsidian-cli"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "obsidian-markdown": {
+  "name": "obsidian-markdown",
+  "version": "",
+  "path": "lacia/skills/obsidian-markdown",
+  "source": "lacia-core-backup",
+  "source_path": "skills/obsidian-markdown",
+  "files": 4,
+  "competitors": [
+   "hermes-backup/skills/obsidian-markdown"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "obsidian-skills/skills/defuddle": {
+  "name": "defuddle",
+  "version": "",
+  "path": "lacia/skills/obsidian-skills/skills/defuddle",
+  "source": "hermes-backup",
+  "source_path": "skills/obsidian-skills/skills/defuddle",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "obsidian-skills/skills/json-canvas": {
+  "name": "json-canvas",
+  "version": "",
+  "path": "lacia/skills/obsidian-skills/skills/json-canvas",
+  "source": "hermes-backup",
+  "source_path": "skills/obsidian-skills/skills/json-canvas",
+  "files": 2,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "obsidian-skills/skills/obsidian-bases": {
+  "name": "obsidian-bases",
+  "version": "",
+  "path": "lacia/skills/obsidian-skills/skills/obsidian-bases",
+  "source": "hermes-backup",
+  "source_path": "skills/obsidian-skills/skills/obsidian-bases",
+  "files": 2,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "obsidian-skills/skills/obsidian-cli": {
+  "name": "obsidian-cli",
+  "version": "",
+  "path": "lacia/skills/obsidian-skills/skills/obsidian-cli",
+  "source": "hermes-backup",
+  "source_path": "skills/obsidian-skills/skills/obsidian-cli",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "obsidian-skills/skills/obsidian-markdown": {
+  "name": "obsidian-markdown",
+  "version": "",
+  "path": "lacia/skills/obsidian-skills/skills/obsidian-markdown",
+  "source": "hermes-backup",
+  "source_path": "skills/obsidian-skills/skills/obsidian-markdown",
+  "files": 4,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "obsidian-vault": {
+  "name": "obsidian-vault",
+  "version": "",
+  "path": "lacia/skills/obsidian-vault",
+  "source": "lacia-core-backup",
+  "source_path": "skills/obsidian-vault",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/obsidian-vault"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "patent-disclosure-skill": {
+  "name": "patent-disclosure-skill",
+  "version": "\"1.8.5\"",
+  "path": "lacia/skills/patent-disclosure-skill",
+  "source": "lacia-core-backup",
+  "source_path": "skills/patent-disclosure-skill",
+  "files": 92,
+  "competitors": [
+   "hermes-backup/skills/patent-disclosure-skill"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "patent-disclosure-skill/home/laciasupperai/ai-agent-skills/skills/patent-disclosure-skill": {
+  "name": "patent-disclosure-skill",
+  "version": "\"1.8.5\"",
+  "path": "lacia/skills/patent-disclosure-skill/home/laciasupperai/ai-agent-skills/skills/patent-disclosure-skill",
+  "source": "lacia-core-backup",
+  "source_path": "skills/patent-disclosure-skill/home/laciasupperai/ai-agent-skills/skills/patent-disclosure-skill",
+  "files": 46,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "performance-optimization": {
+  "name": "performance-optimization",
+  "version": "",
+  "path": "lacia/skills/performance-optimization",
+  "source": "lacia-core-backup",
+  "source_path": "skills/performance-optimization",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/performance-optimization"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "planning-and-task-breakdown": {
+  "name": "planning-and-task-breakdown",
+  "version": "",
+  "path": "lacia/skills/planning-and-task-breakdown",
+  "source": "lacia-core-backup",
+  "source_path": "skills/planning-and-task-breakdown",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/planning-and-task-breakdown"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "productivity/airtable": {
+  "name": "airtable",
+  "version": "1.1.0",
+  "path": "lacia/skills/productivity/airtable",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/productivity/airtable",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/productivity/airtable"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "productivity/google-workspace": {
+  "name": "google-workspace",
+  "version": "1.1.0",
+  "path": "lacia/skills/productivity/google-workspace",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/productivity/google-workspace",
+  "files": 6,
+  "competitors": [
+   "hermes-backup/skills/productivity/google-workspace"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "productivity/lacia-persona": {
+  "name": "lacia-persona",
+  "version": "3.0.0",
+  "path": "lacia/skills/productivity/lacia-persona",
+  "source": "lacia-core-backup",
+  "source_path": "skills/productivity/lacia-persona",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/productivity/lacia-persona"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "productivity/linear": {
+  "name": "linear",
+  "version": "1.0.0",
+  "path": "lacia/skills/productivity/linear",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/productivity/linear",
+  "files": 2,
+  "competitors": [
+   "hermes-backup/skills/productivity/linear"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "productivity/maps": {
+  "name": "maps",
+  "version": "1.2.0",
+  "path": "lacia/skills/productivity/maps",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/productivity/maps",
+  "files": 2,
+  "competitors": [
+   "hermes-backup/skills/productivity/maps"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "productivity/nano-pdf": {
+  "name": "nano-pdf",
+  "version": "1.0.0",
+  "path": "lacia/skills/productivity/nano-pdf",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/productivity/nano-pdf",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/productivity/nano-pdf"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "productivity/notion": {
+  "name": "notion",
+  "version": "2.0.0",
+  "path": "lacia/skills/productivity/notion",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/productivity/notion",
+  "files": 2,
+  "competitors": [
+   "hermes-backup/skills/productivity/notion"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "productivity/ocr-and-documents": {
+  "name": "ocr-and-documents",
+  "version": "2.3.0",
+  "path": "lacia/skills/productivity/ocr-and-documents",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/productivity/ocr-and-documents",
+  "files": 4,
+  "competitors": [
+   "hermes-backup/skills/productivity/ocr-and-documents"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "productivity/powerpoint": {
+  "name": "powerpoint",
+  "version": "",
+  "path": "lacia/skills/productivity/powerpoint",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/productivity/powerpoint",
+  "files": 50,
+  "competitors": [
+   "hermes-backup/skills/productivity/powerpoint"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "productivity/teams-meeting-pipeline": {
+  "name": "teams-meeting-pipeline",
+  "version": "1.1.0",
+  "path": "lacia/skills/productivity/teams-meeting-pipeline",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/productivity/teams-meeting-pipeline",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/productivity/teams-meeting-pipeline"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "prototype": {
+  "name": "prototype",
+  "version": "",
+  "path": "lacia/skills/prototype",
+  "source": "lacia-core-backup",
+  "source_path": "skills/prototype",
+  "files": 3,
+  "competitors": [
+   "hermes-backup/skills/prototype"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "red-teaming/godmode": {
+  "name": "godmode",
+  "version": "1.0.0",
+  "path": "lacia/skills/red-teaming/godmode",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/red-teaming/godmode",
+  "files": 9,
+  "competitors": [
+   "hermes-backup/skills/red-teaming/godmode"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "research/arxiv": {
+  "name": "arxiv",
+  "version": "1.0.0",
+  "path": "lacia/skills/research/arxiv",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/research/arxiv",
+  "files": 2,
+  "competitors": [
+   "hermes-backup/skills/research/arxiv"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "research/blogwatcher": {
+  "name": "blogwatcher",
+  "version": "2.0.0",
+  "path": "lacia/skills/research/blogwatcher",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/research/blogwatcher",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/research/blogwatcher"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "research/llm-wiki": {
+  "name": "llm-wiki",
+  "version": "2.1.0",
+  "path": "lacia/skills/research/llm-wiki",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/research/llm-wiki",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/research/llm-wiki"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "research/polymarket": {
+  "name": "polymarket",
+  "version": "1.0.0",
+  "path": "lacia/skills/research/polymarket",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/research/polymarket",
+  "files": 3,
+  "competitors": [
+   "hermes-backup/skills/research/polymarket"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "research/research-paper-writing": {
+  "name": "research-paper-writing",
+  "version": "1.1.0",
+  "path": "lacia/skills/research/research-paper-writing",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/research/research-paper-writing",
+  "files": 55,
+  "competitors": [
+   "hermes-backup/skills/research/research-paper-writing"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "scaffold-exercises": {
+  "name": "scaffold-exercises",
+  "version": "",
+  "path": "lacia/skills/scaffold-exercises",
+  "source": "lacia-core-backup",
+  "source_path": "skills/scaffold-exercises",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/scaffold-exercises"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "security-and-hardening": {
+  "name": "security-and-hardening",
+  "version": "",
+  "path": "lacia/skills/security-and-hardening",
+  "source": "lacia-core-backup",
+  "source_path": "skills/security-and-hardening",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/security-and-hardening"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "security/pentest-methodology": {
+  "name": "pentest-methodology",
+  "version": "1.9.0",
+  "path": "lacia/skills/security/pentest-methodology",
+  "source": "hermes-backup",
+  "source_path": "skills/security/pentest-methodology",
+  "files": 15,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "setup-pre-commit": {
+  "name": "setup-pre-commit",
+  "version": "",
+  "path": "lacia/skills/setup-pre-commit",
+  "source": "lacia-core-backup",
+  "source_path": "skills/setup-pre-commit",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/setup-pre-commit"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "shipping-and-launch": {
+  "name": "shipping-and-launch",
+  "version": "",
+  "path": "lacia/skills/shipping-and-launch",
+  "source": "lacia-core-backup",
+  "source_path": "skills/shipping-and-launch",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/shipping-and-launch"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "skill-catalog": {
+  "name": "skill-catalog",
+  "version": "",
+  "path": "lacia/skills/skill-catalog",
+  "source": "lacia-core-backup",
+  "source_path": "skills/skill-catalog",
+  "files": 5,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "smart-home/openhue": {
+  "name": "openhue",
+  "version": "1.0.0",
+  "path": "lacia/skills/smart-home/openhue",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/smart-home/openhue",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/smart-home/openhue"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "social-media/xurl": {
+  "name": "xurl",
+  "version": "1.1.1",
+  "path": "lacia/skills/social-media/xurl",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/social-media/xurl",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/social-media/xurl"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "software-copyright": {
+  "name": "software-copyright",
+  "version": "",
+  "path": "lacia/skills/software-copyright",
+  "source": "lacia-core-backup",
+  "source_path": "skills/software-copyright",
+  "files": 184,
+  "competitors": [
+   "hermes-backup/skills/software-copyright"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "software-copyright/home/laciasupperai/ai-agent-skills/skills/software-copyright": {
+  "name": "software-copyright",
+  "version": "",
+  "path": "lacia/skills/software-copyright/home/laciasupperai/ai-agent-skills/skills/software-copyright",
+  "source": "lacia-core-backup",
+  "source_path": "skills/software-copyright/home/laciasupperai/ai-agent-skills/skills/software-copyright",
+  "files": 92,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "software-copyright/home/laciasupperai/ai-agent-skills/skills/software-copyright/vendor/docx-toolkit": {
+  "name": "docx-toolkit",
+  "version": "",
+  "path": "lacia/skills/software-copyright/home/laciasupperai/ai-agent-skills/skills/software-copyright/vendor/docx-toolkit",
+  "source": "lacia-core-backup",
+  "source_path": "skills/software-copyright/home/laciasupperai/ai-agent-skills/skills/software-copyright/vendor/docx-toolkit",
+  "files": 74,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "software-copyright/vendor/docx-toolkit": {
+  "name": "docx-toolkit",
+  "version": "",
+  "path": "lacia/skills/software-copyright/vendor/docx-toolkit",
+  "source": "lacia-core-backup",
+  "source_path": "skills/software-copyright/vendor/docx-toolkit",
+  "files": 74,
+  "competitors": [
+   "hermes-backup/skills/software-copyright/vendor/docx-toolkit"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "software-development/browser-automation-scraping": {
+  "name": "browser-automation-scraping",
+  "version": "",
+  "path": "lacia/skills/software-development/browser-automation-scraping",
+  "source": "hermes-backup",
+  "source_path": "skills/software-development/browser-automation-scraping",
+  "files": 2,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "software-development/casino-app-analysis": {
+  "name": "casino-app-analysis",
+  "version": "",
+  "path": "lacia/skills/software-development/casino-app-analysis",
+  "source": "hermes-backup",
+  "source_path": "skills/software-development/casino-app-analysis",
+  "files": 14,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "software-development/data-to-mobile-app": {
+  "name": "data-to-mobile-app",
+  "version": "1.3.1",
+  "path": "lacia/skills/software-development/data-to-mobile-app",
+  "source": "hermes-backup",
+  "source_path": "skills/software-development/data-to-mobile-app",
+  "files": 10,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "software-development/debugging-hermes-tui-commands": {
+  "name": "debugging-hermes-tui-commands",
+  "version": "1.0.0",
+  "path": "lacia/skills/software-development/debugging-hermes-tui-commands",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/software-development/debugging-hermes-tui-commands",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/software-development/debugging-hermes-tui-commands"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "software-development/github-research": {
+  "name": "github-research",
+  "version": "1.0.0",
+  "path": "lacia/skills/software-development/github-research",
+  "source": "hermes-backup",
+  "source_path": "skills/software-development/github-research",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "software-development/hermes-agent-skill-authoring": {
+  "name": "hermes-agent-skill-authoring",
+  "version": "1.0.0",
+  "path": "lacia/skills/software-development/hermes-agent-skill-authoring",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/software-development/hermes-agent-skill-authoring",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/software-development/hermes-agent-skill-authoring"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "software-development/node-inspect-debugger": {
+  "name": "node-inspect-debugger",
+  "version": "1.0.0",
+  "path": "lacia/skills/software-development/node-inspect-debugger",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/software-development/node-inspect-debugger",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/software-development/node-inspect-debugger"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "software-development/plan": {
+  "name": "plan",
+  "version": "1.0.0",
+  "path": "lacia/skills/software-development/plan",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/software-development/plan",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/software-development/plan"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "software-development/python-debugpy": {
+  "name": "python-debugpy",
+  "version": "1.0.0",
+  "path": "lacia/skills/software-development/python-debugpy",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/software-development/python-debugpy",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/software-development/python-debugpy"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "software-development/requesting-code-review": {
+  "name": "requesting-code-review",
+  "version": "2.0.0",
+  "path": "lacia/skills/software-development/requesting-code-review",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/software-development/requesting-code-review",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/software-development/requesting-code-review"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "software-development/spike": {
+  "name": "spike",
+  "version": "1.0.0",
+  "path": "lacia/skills/software-development/spike",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/software-development/spike",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/software-development/spike"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "software-development/subagent-driven-development": {
+  "name": "subagent-driven-development",
+  "version": "1.1.0",
+  "path": "lacia/skills/software-development/subagent-driven-development",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/software-development/subagent-driven-development",
+  "files": 3,
+  "competitors": [
+   "hermes-backup/skills/software-development/subagent-driven-development"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "software-development/systematic-debugging": {
+  "name": "systematic-debugging",
+  "version": "1.1.0",
+  "path": "lacia/skills/software-development/systematic-debugging",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/software-development/systematic-debugging",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/software-development/systematic-debugging"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "software-development/test-driven-development": {
+  "name": "test-driven-development",
+  "version": "1.1.0",
+  "path": "lacia/skills/software-development/test-driven-development",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/software-development/test-driven-development",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/software-development/test-driven-development"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "software-development/writing-plans": {
+  "name": "writing-plans",
+  "version": "1.1.0",
+  "path": "lacia/skills/software-development/writing-plans",
+  "source": "lacia-core-backup",
+  "source_path": "built-in/software-development/writing-plans",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/software-development/writing-plans"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "source-driven-development": {
+  "name": "source-driven-development",
+  "version": "",
+  "path": "lacia/skills/source-driven-development",
+  "source": "lacia-core-backup",
+  "source_path": "skills/source-driven-development",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/source-driven-development"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "spec-driven-development": {
+  "name": "spec-driven-development",
+  "version": "",
+  "path": "lacia/skills/spec-driven-development",
+  "source": "lacia-core-backup",
+  "source_path": "skills/spec-driven-development",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/spec-driven-development"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "superpowers/brainstorming": {
+  "name": "brainstorming",
+  "version": "",
+  "path": "lacia/skills/superpowers/brainstorming",
+  "source": "hermes-backup",
+  "source_path": "skills/superpowers/brainstorming",
+  "files": 8,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "superpowers/dispatching-parallel-agents": {
+  "name": "dispatching-parallel-agents",
+  "version": "",
+  "path": "lacia/skills/superpowers/dispatching-parallel-agents",
+  "source": "hermes-backup",
+  "source_path": "skills/superpowers/dispatching-parallel-agents",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "superpowers/executing-plans": {
+  "name": "executing-plans",
+  "version": "",
+  "path": "lacia/skills/superpowers/executing-plans",
+  "source": "hermes-backup",
+  "source_path": "skills/superpowers/executing-plans",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "superpowers/finishing-a-development-branch": {
+  "name": "finishing-a-development-branch",
+  "version": "",
+  "path": "lacia/skills/superpowers/finishing-a-development-branch",
+  "source": "hermes-backup",
+  "source_path": "skills/superpowers/finishing-a-development-branch",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "superpowers/receiving-code-review": {
+  "name": "receiving-code-review",
+  "version": "",
+  "path": "lacia/skills/superpowers/receiving-code-review",
+  "source": "hermes-backup",
+  "source_path": "skills/superpowers/receiving-code-review",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "superpowers/requesting-code-review": {
+  "name": "requesting-code-review",
+  "version": "",
+  "path": "lacia/skills/superpowers/requesting-code-review",
+  "source": "hermes-backup",
+  "source_path": "skills/superpowers/requesting-code-review",
+  "files": 2,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "superpowers/subagent-driven-development": {
+  "name": "subagent-driven-development",
+  "version": "",
+  "path": "lacia/skills/superpowers/subagent-driven-development",
+  "source": "hermes-backup",
+  "source_path": "skills/superpowers/subagent-driven-development",
+  "files": 4,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "superpowers/systematic-debugging": {
+  "name": "systematic-debugging",
+  "version": "",
+  "path": "lacia/skills/superpowers/systematic-debugging",
+  "source": "hermes-backup",
+  "source_path": "skills/superpowers/systematic-debugging",
+  "files": 11,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "superpowers/test-driven-development": {
+  "name": "test-driven-development",
+  "version": "",
+  "path": "lacia/skills/superpowers/test-driven-development",
+  "source": "hermes-backup",
+  "source_path": "skills/superpowers/test-driven-development",
+  "files": 2,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "superpowers/using-git-worktrees": {
+  "name": "using-git-worktrees",
+  "version": "",
+  "path": "lacia/skills/superpowers/using-git-worktrees",
+  "source": "hermes-backup",
+  "source_path": "skills/superpowers/using-git-worktrees",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "superpowers/using-superpowers": {
+  "name": "using-superpowers",
+  "version": "",
+  "path": "lacia/skills/superpowers/using-superpowers",
+  "source": "hermes-backup",
+  "source_path": "skills/superpowers/using-superpowers",
+  "files": 4,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "superpowers/verification-before-completion": {
+  "name": "verification-before-completion",
+  "version": "",
+  "path": "lacia/skills/superpowers/verification-before-completion",
+  "source": "hermes-backup",
+  "source_path": "skills/superpowers/verification-before-completion",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "superpowers/writing-plans": {
+  "name": "writing-plans",
+  "version": "",
+  "path": "lacia/skills/superpowers/writing-plans",
+  "source": "hermes-backup",
+  "source_path": "skills/superpowers/writing-plans",
+  "files": 2,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "superpowers/writing-skills": {
+  "name": "writing-skills",
+  "version": "",
+  "path": "lacia/skills/superpowers/writing-skills",
+  "source": "hermes-backup",
+  "source_path": "skills/superpowers/writing-skills",
+  "files": 7,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "tdd": {
+  "name": "tdd",
+  "version": "",
+  "path": "lacia/skills/tdd",
+  "source": "lacia-core-backup",
+  "source_path": "skills/tdd",
+  "files": 6,
+  "competitors": [
+   "hermes-backup/skills/tdd"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "test-driven-development": {
+  "name": "test-driven-development",
+  "version": "",
+  "path": "lacia/skills/test-driven-development",
+  "source": "lacia-core-backup",
+  "source_path": "skills/test-driven-development",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/test-driven-development"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "triage": {
+  "name": "triage",
+  "version": "",
+  "path": "lacia/skills/triage",
+  "source": "lacia-core-backup",
+  "source_path": "skills/triage",
+  "files": 3,
+  "competitors": [
+   "hermes-backup/skills/triage"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "using-agent-skills": {
+  "name": "using-agent-skills",
+  "version": "",
+  "path": "lacia/skills/using-agent-skills",
+  "source": "lacia-core-backup",
+  "source_path": "skills/using-agent-skills",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/using-agent-skills"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "write-a-skill": {
+  "name": "write-a-skill",
+  "version": "",
+  "path": "lacia/skills/write-a-skill",
+  "source": "lacia-core-backup",
+  "source_path": "skills/write-a-skill",
+  "files": 2,
+  "competitors": [
+   "hermes-backup/skills/write-a-skill"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "yuanbao": {
+  "name": "yuanbao",
+  "version": "1.0.0",
+  "path": "lacia/skills/yuanbao",
+  "source": "lacia-core-backup",
+  "source_path": "skills/yuanbao",
+  "files": 2,
+  "competitors": [
+   "hermes-backup/skills/yuanbao"
+  ],
+  "status": "canonical_with_competitors"
+ },
+ "yuanbao/home/laciasupperai/ai-agent-skills/skills/yuanbao": {
+  "name": "yuanbao",
+  "version": "1.0.0",
+  "path": "lacia/skills/yuanbao/home/laciasupperai/ai-agent-skills/skills/yuanbao",
+  "source": "lacia-core-backup",
+  "source_path": "skills/yuanbao/home/laciasupperai/ai-agent-skills/skills/yuanbao",
+  "files": 1,
+  "competitors": [],
+  "status": "canonical"
+ },
+ "zoom-out": {
+  "name": "zoom-out",
+  "version": "",
+  "path": "lacia/skills/zoom-out",
+  "source": "lacia-core-backup",
+  "source_path": "skills/zoom-out",
+  "files": 1,
+  "competitors": [
+   "hermes-backup/skills/zoom-out"
+  ],
+  "status": "canonical_with_competitors"
+ }
+}

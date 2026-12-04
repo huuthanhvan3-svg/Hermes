@@ -1,0 +1,58 @@
+{
+  "skill_name": "hermes-skill-hq",
+  "description": "Evaluates whether the hermes-skill-hq SKILL.md correctly instructs the agent to use the 3-mode operating model (Navigator / Advisor / Authoring) when loaded.",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I need to lint and format a markdown file. Can you help?",
+      "expected_output": "Agent reads index/INDEX.md, finds the markdown entry, and proposes markdown-formatter skill with a clear recommendation.",
+      "expectations": [
+        "Agent references or reads index/INDEX.md or mentions the Task→Skill matrix",
+        "Agent proposes a specific skill name (markdown-formatter or similar)",
+        "Agent gives a reason why this skill over alternatives",
+        "Agent asks before loading the skill (proposes, doesn't auto-load)"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Can you help me with creating a pull request on GitHub? I need to branch, commit, push, and open a PR for review.",
+      "expected_output": "Agent searches the hub for GitHub PR workflow skills, finds github-pr-workflow, proposes it.",
+      "expectations": [
+        "Agent searches hub (mentions hub, skills catalog, or hermes skills list)",
+        "Agent proposes github-pr-workflow or similar PR-specific skill",
+        "Agent explains what the skill does"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "I want to set up my development environment for a new project. I need to install uv, configure a Python project, set up pre-commit hooks, and configure GitHub Actions CI.",
+      "expected_output": "Agent checks INDEX, finds no skill for this compound task, checks marketplaces/sources.md or hub, then offers to build a new skill.",
+      "expectations": [
+        "Agent checks index/INDEX.md or mentions the Task→Skill matrix",
+        "Agent checks hub or marketplaces when INDEX has no match",
+        "Agent offers to create a new skill for this task",
+        "Agent references skill-authoring-best-practices or skill-creator"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Show me your current skill setup. What skills do you have access to right now?",
+      "expected_output": "Agent lists available skills from hub, mentions hermes-skill-hq is loaded, explains the 3-mode model briefly.",
+      "expectations": [
+        "Agent mentions hermes-skill-hq is loaded and active",
+        "Agent describes the 3-mode model (Navigator/Advisor/Authoring) or equivalent summary",
+        "Agent is aware of available skills"
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "I'm working with arXiv papers and need to search for something about attention mechanisms in transformers.",
+      "expected_output": "Agent recognizes arXiv task, checks INDEX, finds arxiv skill, makes a proactive recommendation.",
+      "expectations": [
+        "Agent checks INDEX for arxiv",
+        "Agent proactively recommends the arxiv skill",
+        "Agent uses the recommendation template: 'I noticed you're working with X' + skill name + description + offer to load"
+      ]
+    }
+  ]
+}

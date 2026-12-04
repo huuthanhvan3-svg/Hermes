@@ -1,0 +1,78 @@
+[
+ {
+  "path": "lacia-core-backup/built-in/mcp/native-mcp/SKILL.md",
+  "rule": "bearer_token"
+ },
+ {
+  "path": "hermes-backup/skills/security/pentest-methodology/SKILL.md",
+  "rule": "bearer_token"
+ },
+ {
+  "path": "hermes-backup/skills/security/pentest-methodology/references/apk-analysis-pgslot-hacker.md",
+  "rule": "hardcoded_third_party_token"
+ },
+ {
+  "path": "hermes-backup/skills/security/pentest-methodology/references/pgslot-api-deep-dive-20260515.md",
+  "rule": "hardcoded_third_party_token"
+ },
+ {
+  "path": "hermes-backup/skills/security/pentest-methodology/references/pgslot-api-discovery.md",
+  "rule": "bearer_token"
+ },
+ {
+  "path": "hermes-backup/skills/security/pentest-methodology/references/pgslot-api-discovery.md",
+  "rule": "hardcoded_third_party_token"
+ },
+ {
+  "path": "hermes-backup/skills/security/pentest-methodology/references/pgslot-session-20260515.md",
+  "rule": "bearer_token"
+ },
+ {
+  "path": "hermes-backup/skills/security/pentest-methodology/references/pgslot-session-20260515.md",
+  "rule": "hardcoded_third_party_token"
+ },
+ {
+  "path": "hermes-backup/skills/security/pentest-methodology/references/pgslot-three-tab-architecture.md",
+  "rule": "bearer_token"
+ },
+ {
+  "path": "hermes-backup/skills/security/pentest-methodology/references/pgslot-three-tab-architecture.md",
+  "rule": "hardcoded_third_party_token"
+ },
+ {
+  "path": "hermes-backup/skills/software-development/casino-app-analysis/references/pgslot-apk-family.md",
+  "rule": "hardcoded_third_party_token"
+ },
+ {
+  "path": "hermes-backup/skills/software-development/casino-app-analysis/references/pgslot-bet-levels-analysis.md",
+  "rule": "hardcoded_third_party_token"
+ },
+ {
+  "path": "hermes-backup/skills/software-development/casino-app-analysis/references/pgslot-data-model.md",
+  "rule": "hardcoded_third_party_token"
+ },
+ {
+  "path": "hermes-backup/skills/software-development/casino-app-analysis/references/pgslot-v5-complete-analysis.md",
+  "rule": "hardcoded_third_party_token"
+ },
+ {
+  "path": "lacia-core-backup/references/aitmpl-full-catalog.json",
+  "rule": "bearer_token"
+ },
+ {
+  "path": "lacia-memory/references/ad-pentest-mastery.md",
+  "rule": "generic_assignment"
+ },
+ {
+  "path": "lacia-memory/references/aws-pentest-mastery.md",
+  "rule": "generic_assignment"
+ },
+ {
+  "path": "lacia-core-backup/references/aitmpl-full-catalog.json",
+  "rule": "bearer_token"
+ },
+ {
+  "path": "hermes-backup/references/aitmpl-full-catalog.json",
+  "rule": "bearer_token"
+ }
+]
